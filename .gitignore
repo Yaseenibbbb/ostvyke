@@ -7,3 +7,12 @@
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Gesundheitswaechter demo: tools, models and render intermediates
+figma-demo/.venv/
+figma-demo/voices/
+figma-demo/node_modules
+figma-demo/build/out/
+figma-demo/build/tts/
+figma-demo/build/frames/
+figma-demo/raw/sheet*.png

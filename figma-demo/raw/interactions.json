@@ -1,0 +1,2906 @@
+{
+ "4:84": [
+  {
+   "node": "64:1894",
+   "name": "Group 58",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "64:1858",
+   "dest_name": "02A – Startseite · Beide aktiviert",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "Weiter"
+  },
+  {
+   "node": "5:195",
+   "name": "Group 1",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:128",
+   "dest_name": "01C – Nur Pausen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    403,
+    342,
+    86
+   ],
+   "text": "Trinken\nAlle 60 Minuten"
+  },
+  {
+   "node": "5:197",
+   "name": "Group 2",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:106",
+   "dest_name": "01B – Nur Trinken",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    507,
+    342,
+    86
+   ],
+   "text": "Kurze Pause\nAlle 90 Minuten"
+  }
+ ],
+ "14:521": [
+  {
+   "node": "15:605",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "Fokusmodus starten"
+  },
+  {
+   "node": "51:1273",
+   "name": "Group 43",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:762",
+   "dest_name": "06 – Einstellungen.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    635,
+    263,
+    54
+   ],
+   "text": "Einstellungen"
+  },
+  {
+   "node": "15:558",
+   "name": "Rectangle 3960",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1566",
+   "dest_name": "06-P60 – Einstellungen · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    635,
+    263,
+    54
+   ],
+   "text": ""
+  }
+ ],
+ "60:1731": [
+  {
+   "node": "60:1733",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "Fokusmodus starten"
+  },
+  {
+   "node": "60:1752",
+   "name": "Group 43",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1607",
+   "dest_name": "06-P120 – Einstellungen · Pause 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    635,
+    263,
+    54
+   ],
+   "text": "Einstellungen"
+  }
+ ],
+ "51:1279": [
+  {
+   "node": "51:1281",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "Fokusmodus starten"
+  },
+  {
+   "node": "51:1300",
+   "name": "Group 43",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:762",
+   "dest_name": "06 – Einstellungen.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    635,
+    263,
+    54
+   ],
+   "text": "Einstellungen"
+  },
+  {
+   "node": "51:1301",
+   "name": "Rectangle 3960",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1039",
+   "dest_name": "06-30 – Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    635,
+    263,
+    54
+   ],
+   "text": ""
+  }
+ ],
+ "64:1858": [
+  {
+   "node": "64:1860",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "Fokusmodus starten"
+  },
+  {
+   "node": "64:1904",
+   "name": "Group 16",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:609",
+   "dest_name": "04 – Trinkerinnerung.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    754,
+    263,
+    54
+   ],
+   "text": "Demo: Trinkerinnerung anzeigen"
+  },
+  {
+   "node": "64:1879",
+   "name": "Group 43",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:762",
+   "dest_name": "06 – Einstellungen.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    635,
+    263,
+    54
+   ],
+   "text": "Einstellungen"
+  }
+ ],
+ "51:1316": [
+  {
+   "node": "51:1318",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "Fokusmodus starten"
+  },
+  {
+   "node": "51:1337",
+   "name": "Group 43",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:762",
+   "dest_name": "06 – Einstellungen.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    635,
+    263,
+    54
+   ],
+   "text": "Einstellungen"
+  },
+  {
+   "node": "51:1338",
+   "name": "Rectangle 3960",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1078",
+   "dest_name": "06-90 – Einstellungen · Trinken 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    635,
+    263,
+    54
+   ],
+   "text": ""
+  }
+ ],
+ "22:762": [
+  {
+   "node": "22:765",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "64:1858",
+   "dest_name": "02A – Startseite · Beide aktiviert",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "30:838",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "42:1244",
+   "name": "Group 35",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "32:840",
+   "dest_name": "06A – Trinkintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "57:1457",
+   "name": "Group 49",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "56:1396",
+   "dest_name": "06B – Pausenintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    584,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "60:1566": [
+  {
+   "node": "60:1568",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "60:1767",
+   "name": "Group 54",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "60:1572",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "60:1583",
+   "name": "Group 35",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "32:840",
+   "dest_name": "06A – Trinkintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "60:1591",
+   "name": "Group 49",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1459",
+   "dest_name": "06B-60 – Pausenintervall 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    584,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  }
+ ],
+ "60:1607": [
+  {
+   "node": "60:1609",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1731",
+   "dest_name": "02E – Startseite · Pause 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "60:1769",
+   "name": "Group 55",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1731",
+   "dest_name": "02E – Startseite · Pause 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "60:1613",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "60:1624",
+   "name": "Group 35",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "32:840",
+   "dest_name": "06A – Trinkintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "60:1632",
+   "name": "Group 49",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1509",
+   "dest_name": "06B-120 – Pausenintervall 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    584,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  }
+ ],
+ "60:1652": [
+  {
+   "node": "60:1654",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "64:1858",
+   "dest_name": "02A – Startseite · Beide aktiviert",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "60:1658",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:84",
+   "dest_name": "01A – Beide aktiviert",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "60:1669",
+   "name": "Group 35",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "32:840",
+   "dest_name": "06A – Trinkintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "60:1677",
+   "name": "Group 49",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "56:1396",
+   "dest_name": "06B – Pausenintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    584,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "42:1154": [
+  {
+   "node": "42:1156",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "64:1858",
+   "dest_name": "02A – Startseite · Beide aktiviert",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "42:1160",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "42:1240",
+   "name": "Group 33",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1191",
+   "dest_name": "06A-60 – Trinkintervall 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "42:1178",
+   "name": "Rectangle 3962",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1155",
+   "dest_name": "06B – trink 60 Pausenintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    584,
+    268,
+    36
+   ],
+   "text": ""
+  }
+ ],
+ "42:1078": [
+  {
+   "node": "42:1080",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "51:1316",
+   "dest_name": "02C – Startseite · Trinken 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "42:1084",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "42:1115",
+   "name": "Group 32",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "38:988",
+   "dest_name": "06A-90 – Trinkintervall 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  },
+  {
+   "node": "42:1102",
+   "name": "Rectangle 3962",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1304",
+   "dest_name": "06B – trink 90 Pausenintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    584,
+    268,
+    36
+   ],
+   "text": ""
+  }
+ ],
+ "137:1453": [
+  {
+   "node": "137:1455",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "51:1316",
+   "dest_name": "02C – Startseite · Trinken 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "137:1459",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "137:1469",
+   "name": "Group 32",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "38:988",
+   "dest_name": "06A-90 – Trinkintervall 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  },
+  {
+   "node": "137:1478",
+   "name": "Rectangle 3962",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1304",
+   "dest_name": "06B – trink 90 Pausenintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    584,
+    268,
+    36
+   ],
+   "text": ""
+  }
+ ],
+ "137:1492": [
+  {
+   "node": "137:1494",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "51:1316",
+   "dest_name": "02C – Startseite · Trinken 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "137:1498",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "137:1508",
+   "name": "Group 32",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "38:988",
+   "dest_name": "06A-90 – Trinkintervall 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  },
+  {
+   "node": "137:1517",
+   "name": "Rectangle 3962",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1304",
+   "dest_name": "06B – trink 90 Pausenintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    584,
+    268,
+    36
+   ],
+   "text": ""
+  }
+ ],
+ "42:1039": [
+  {
+   "node": "42:1041",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "51:1279",
+   "dest_name": "02B – Startseite · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "42:1045",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "46:1252",
+   "name": "Group 39",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "38:895",
+   "dest_name": "06A-30 – Trinkintervall 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 30 Minuten"
+  },
+  {
+   "node": "42:1063",
+   "name": "Rectangle 3962",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "56:1396",
+   "dest_name": "06B – Pausenintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    584,
+    268,
+    36
+   ],
+   "text": ""
+  }
+ ],
+ "137:1077": [
+  {
+   "node": "137:1079",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "51:1279",
+   "dest_name": "02B – Startseite · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "137:1083",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "137:1093",
+   "name": "Group 39",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "38:895",
+   "dest_name": "06A-30 – Trinkintervall 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 30 Minuten"
+  },
+  {
+   "node": "137:1102",
+   "name": "Rectangle 3962",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "56:1396",
+   "dest_name": "06B – Pausenintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    584,
+    268,
+    36
+   ],
+   "text": ""
+  }
+ ],
+ "137:1116": [
+  {
+   "node": "137:1118",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "51:1279",
+   "dest_name": "02B – Startseite · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "137:1122",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "137:1132",
+   "name": "Group 39",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "38:895",
+   "dest_name": "06A-30 – Trinkintervall 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 30 Minuten"
+  },
+  {
+   "node": "137:1141",
+   "name": "Rectangle 3962",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "56:1396",
+   "dest_name": "06B – Pausenintervall auswählen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    584,
+    268,
+    36
+   ],
+   "text": ""
+  }
+ ],
+ "32:840": [
+  {
+   "node": "32:842",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "32:846",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "38:894",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1039",
+   "dest_name": "06-30 – Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    485,
+    268,
+    36
+   ],
+   "text": "Alle 30 Minuten"
+  },
+  {
+   "node": "42:1034",
+   "name": "Group 27",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1078",
+   "dest_name": "06-90 – Einstellungen · Trinken 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    561,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  },
+  {
+   "node": "42:1242",
+   "name": "Group 34",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1154",
+   "dest_name": "06-60 – Einstellungen · Trinken 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    523,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  }
+ ],
+ "38:988": [
+  {
+   "node": "38:990",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "51:1352",
+   "name": "Group 45",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "51:1316",
+   "dest_name": "02C – Startseite · Trinken 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "38:994",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "42:1248",
+   "name": "Group 37",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1078",
+   "dest_name": "06-90 – Einstellungen · Trinken 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  },
+  {
+   "node": "38:1017",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1039",
+   "dest_name": "06-30 – Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    485,
+    268,
+    36
+   ],
+   "text": "Alle 30 Minuten"
+  },
+  {
+   "node": "42:1037",
+   "name": "Group 29",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1154",
+   "dest_name": "06-60 – Einstellungen · Trinken 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    523,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "42:1036",
+   "name": "Group 28",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1078",
+   "dest_name": "06-90 – Einstellungen · Trinken 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    561,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "42:1191": [
+  {
+   "node": "42:1193",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "42:1197",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "42:1250",
+   "name": "Group 38",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1154",
+   "dest_name": "06-60 – Einstellungen · Trinken 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "42:1221",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1039",
+   "dest_name": "06-30 – Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    485,
+    268,
+    36
+   ],
+   "text": "Alle 30 Minuten"
+  },
+  {
+   "node": "42:1224",
+   "name": "Group 29",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1154",
+   "dest_name": "06-60 – Einstellungen · Trinken 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    523,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "42:1227",
+   "name": "Group 28",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1078",
+   "dest_name": "06-90 – Einstellungen · Trinken 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    561,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "38:895": [
+  {
+   "node": "38:897",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "53:1357",
+   "name": "Group 46",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "51:1279",
+   "dest_name": "02B – Startseite · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    63,
+    653,
+    263,
+    54
+   ],
+   "text": "Speichern"
+  },
+  {
+   "node": "38:901",
+   "name": "Group 24",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    717,
+    263,
+    54
+   ],
+   "text": "Zurück zur Startseite"
+  },
+  {
+   "node": "42:1246",
+   "name": "Group 36",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1039",
+   "dest_name": "06-30 – Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    447,
+    268,
+    36
+   ],
+   "text": "Alle 30 Minuten"
+  },
+  {
+   "node": "38:924",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1039",
+   "dest_name": "06-30 – Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    485,
+    268,
+    36
+   ],
+   "text": "Alle 30 Minuten"
+  },
+  {
+   "node": "48:1256",
+   "name": "Group 40",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1154",
+   "dest_name": "06-60 – Einstellungen · Trinken 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    523,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "48:1257",
+   "name": "Group 41",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1078",
+   "dest_name": "06-90 – Einstellungen · Trinken 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    561,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "22:609": [
+  {
+   "node": "22:612",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "In 5 Min. errinern"
+  },
+  {
+   "node": "61:1856",
+   "name": "Group 57",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:675",
+   "dest_name": "05B – Erinnerung verschoben",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "In 5 Min. errinern"
+  },
+  {
+   "node": "22:740",
+   "name": "Group 17",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:653",
+   "dest_name": "05A – Erinnerung erledigt",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    635,
+    263,
+    54
+   ],
+   "text": "Erledigt"
+  },
+  {
+   "node": "60:1844",
+   "name": "Group 56",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:653",
+   "dest_name": "05A – Erinnerung erledigt",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    635,
+    263,
+    54
+   ],
+   "text": "Erledigt"
+  }
+ ],
+ "22:697": [
+  {
+   "node": "22:700",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "In 5 Min. errinern"
+  },
+  {
+   "node": "22:708",
+   "name": "Group 1",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:128",
+   "dest_name": "01C – Nur Pausen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    403,
+    342,
+    172
+   ],
+   "text": "Zeit zu trinken\n\nDeine Trinkerinnerung"
+  },
+  {
+   "node": "22:756",
+   "name": "Group 22",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    631,
+    263,
+    54
+   ],
+   "text": "Erledigt"
+  }
+ ],
+ "22:653": [
+  {
+   "node": "22:656",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:84",
+   "dest_name": "01A – Beide aktiviert",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    599,
+    263,
+    54
+   ],
+   "text": "Zur Startseite"
+  },
+  {
+   "node": "22:664",
+   "name": "Group 1",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:128",
+   "dest_name": "01C – Nur Pausen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    403,
+    342,
+    172
+   ],
+   "text": "Erinnerung erledigt\n\nGut gemacht! Deine "
+  }
+ ],
+ "22:675": [
+  {
+   "node": "22:678",
+   "name": "Group 15",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    90,
+    710,
+    24,
+    24
+   ],
+   "text": ""
+  },
+  {
+   "node": "22:754",
+   "name": "Group 21",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:609",
+   "dest_name": "04 – Trinkerinnerung.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    65,
+    598,
+    263,
+    54
+   ],
+   "text": "Zur Startseite"
+  }
+ ],
+ "15:565": [
+  {
+   "node": "15:607",
+   "name": "Group 16",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "14:521",
+   "dest_name": "02D – Startseite · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "Fokusmodus beenden"
+  },
+  {
+   "node": "15:575",
+   "name": "Group 1",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:128",
+   "dest_name": "01C – Nur Pausen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    403,
+    342,
+    86
+   ],
+   "text": "Trinken\nWährend der Fokusphase zurückges"
+  },
+  {
+   "node": "15:581",
+   "name": "Group 2",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:106",
+   "dest_name": "01B – Nur Trinken",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    507,
+    342,
+    86
+   ],
+   "text": "Kurze Pause\nWährend der Fokusphase zurüc"
+  },
+  {
+   "node": "51:1275",
+   "name": "Group 44",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:762",
+   "dest_name": "06 – Einstellungen.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    635,
+    263,
+    54
+   ],
+   "text": "Einstellungen"
+  }
+ ],
+ "4:106": [
+  {
+   "node": "5:206",
+   "name": "Group 3",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:171",
+   "dest_name": "01D – Beide deaktiviert",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    403,
+    342,
+    86
+   ],
+   "text": "Trinken\nAlle 60 Minuten"
+  },
+  {
+   "node": "5:207",
+   "name": "Group 4",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:84",
+   "dest_name": "01A – Beide aktiviert",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    507,
+    342,
+    86
+   ],
+   "text": "Kurze Pause\nAlle 90 Minuten"
+  },
+  {
+   "node": "5:235",
+   "name": "Rectangle 3959",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:609",
+   "dest_name": "04 – Trinkerinnerung.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": ""
+  }
+ ],
+ "4:128": [
+  {
+   "node": "5:208",
+   "name": "Group 5",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:84",
+   "dest_name": "01A – Beide aktiviert",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    257,
+    342,
+    372
+   ],
+   "text": "Trinken\nAlle 60 Minuten | Willkommen! | Was möchtest du aktivieren? | Wähle die Erinnerungen, die dich im Allt | Jederzeit in den Einstellungen änderbar."
+  },
+  {
+   "node": "5:209",
+   "name": "Group 6",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:171",
+   "dest_name": "01D – Beide deaktiviert",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    507,
+    342,
+    86
+   ],
+   "text": "Kurze Pause\nAlle 90 Minuten"
+  },
+  {
+   "node": "5:209",
+   "name": "Group 6",
+   "trigger": "DRAG",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": "SMART_ANIMATE",
+   "dur": 0.30000001192092896,
+   "rect": [
+    24,
+    507,
+    342,
+    86
+   ],
+   "text": "Kurze Pause\nAlle 90 Minuten"
+  },
+  {
+   "node": "5:244",
+   "name": "Group 11",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "15:565",
+   "dest_name": "03 – Fokusmodus aktiv.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "Weiter"
+  }
+ ],
+ "4:171": [
+  {
+   "node": "5:210",
+   "name": "Group 7",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:106",
+   "dest_name": "01B – Nur Trinken",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    403,
+    342,
+    86
+   ],
+   "text": "Trinken\nAlle 60 Minuten"
+  },
+  {
+   "node": "5:211",
+   "name": "Group 8",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "4:128",
+   "dest_name": "01C – Nur Pausen",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    24,
+    507,
+    342,
+    86
+   ],
+   "text": "Kurze Pause\nAlle 90 Minuten"
+  },
+  {
+   "node": "99:226",
+   "name": "Group 60",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "99:227",
+   "dest_name": "02D – Beide deaktiviert",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    695,
+    263,
+    54
+   ],
+   "text": "Ohne Erinnerungen fortfahren"
+  }
+ ],
+ "99:227": [
+  {
+   "node": "99:238",
+   "name": "Group 10",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:762",
+   "dest_name": "06 – Einstellungen.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    64,
+    612,
+    263,
+    54
+   ],
+   "text": "Einstellungen öffnen"
+  },
+  {
+   "node": "111:596",
+   "name": "System / settings",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "22:762",
+   "dest_name": "06 – Einstellungen.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    95,
+    627,
+    23,
+    23
+   ],
+   "text": ""
+  }
+ ],
+ "56:1396": [
+  {
+   "node": "57:1456",
+   "name": "Group 48",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    477,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  },
+  {
+   "node": "56:1444",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1116",
+   "dest_name": "06-30 120– Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    589,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "56:1434",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1077",
+   "dest_name": "06-30 60– Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    515,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "56:1455",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1039",
+   "dest_name": "06-30 – Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    552,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "137:1155": [
+  {
+   "node": "137:1179",
+   "name": "Group 48",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    477,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  },
+  {
+   "node": "137:1184",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1607",
+   "dest_name": "06-P120 – Einstellungen · Pause 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    589,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "137:1187",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1566",
+   "dest_name": "06-P60 – Einstellungen · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    515,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "137:1190",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    552,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "137:1304": [
+  {
+   "node": "137:1328",
+   "name": "Group 48",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    477,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  },
+  {
+   "node": "137:1333",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1607",
+   "dest_name": "06-P120 – Einstellungen · Pause 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    589,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "137:1336",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1453",
+   "dest_name": "06-90 – Einstellungen · Trinken 90 Min. pause 60 ",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    515,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "137:1339",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    552,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "60:1459": [
+  {
+   "node": "60:1484",
+   "name": "Group 48",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1566",
+   "dest_name": "06-P60 – Einstellungen · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    477,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "60:1490",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1116",
+   "dest_name": "06-30 120– Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    589,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "60:1493",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1077",
+   "dest_name": "06-30 60– Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    515,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "60:1496",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    285,
+    521,
+    24,
+    24
+   ],
+   "text": ""
+  },
+  {
+   "node": "117:681",
+   "name": "Group 49",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1116",
+   "dest_name": "06-30 120– Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    552,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "137:1195": [
+  {
+   "node": "137:1219",
+   "name": "Group 48",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1566",
+   "dest_name": "06-P60 – Einstellungen · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    477,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "137:1224",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1607",
+   "dest_name": "06-P120 – Einstellungen · Pause 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    589,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "137:1227",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1566",
+   "dest_name": "06-P60 – Einstellungen · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    515,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "137:1230",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    285,
+    521,
+    24,
+    24
+   ],
+   "text": ""
+  },
+  {
+   "node": "137:1233",
+   "name": "Group 49",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    552,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "137:1344": [
+  {
+   "node": "137:1368",
+   "name": "Group 48",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1566",
+   "dest_name": "06-P60 – Einstellungen · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    477,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "137:1373",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1607",
+   "dest_name": "06-P120 – Einstellungen · Pause 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    589,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "137:1376",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1566",
+   "dest_name": "06-P60 – Einstellungen · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    515,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "137:1379",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    285,
+    521,
+    24,
+    24
+   ],
+   "text": ""
+  },
+  {
+   "node": "137:1382",
+   "name": "Group 49",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1078",
+   "dest_name": "06-90 – Einstellungen · Trinken 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    552,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "60:1509": [
+  {
+   "node": "60:1534",
+   "name": "Group 48",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1607",
+   "dest_name": "06-P120 – Einstellungen · Pause 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    477,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "60:1540",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1116",
+   "dest_name": "06-30 120– Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    589,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "60:1543",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1077",
+   "dest_name": "06-30 60– Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    515,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "60:1546",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    285,
+    596,
+    24,
+    24
+   ],
+   "text": ""
+  },
+  {
+   "node": "117:689",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "42:1039",
+   "dest_name": "06-30 – Einstellungen · Trinken 30 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    551,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "137:1236": [
+  {
+   "node": "137:1260",
+   "name": "Group 48",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1607",
+   "dest_name": "06-P120 – Einstellungen · Pause 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    477,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "137:1265",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1607",
+   "dest_name": "06-P120 – Einstellungen · Pause 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    589,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "137:1268",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1566",
+   "dest_name": "06-P60 – Einstellungen · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    515,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "137:1271",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    285,
+    596,
+    24,
+    24
+   ],
+   "text": ""
+  },
+  {
+   "node": "137:1274",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    551,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ],
+ "137:1385": [
+  {
+   "node": "137:1409",
+   "name": "Group 48",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1607",
+   "dest_name": "06-P120 – Einstellungen · Pause 120 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    62,
+    477,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "137:1414",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "137:1492",
+   "dest_name": "06-90 – Einstellungen · Trinken 90 Min. pause 120",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    589,
+    268,
+    36
+   ],
+   "text": "Alle 120 Minuten"
+  },
+  {
+   "node": "137:1417",
+   "name": "Group 26",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1566",
+   "dest_name": "06-P60 – Einstellungen · Pause 60 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    515,
+    268,
+    36
+   ],
+   "text": "Alle 60 Minuten"
+  },
+  {
+   "node": "137:1420",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    285,
+    596,
+    24,
+    24
+   ],
+   "text": ""
+  },
+  {
+   "node": "137:1423",
+   "name": "Group 47",
+   "trigger": "ON_CLICK",
+   "action": "NODE",
+   "nav": "NAVIGATE",
+   "dest": "60:1652",
+   "dest_name": "06-P90 – Einstellungen · Pause 90 Min.",
+   "trans": null,
+   "dur": null,
+   "rect": [
+    61,
+    551,
+    268,
+    36
+   ],
+   "text": "Alle 90 Minuten"
+  }
+ ]
+}
