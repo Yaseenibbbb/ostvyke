@@ -1,87 +1,87 @@
-0.76 | In diesem Video stelle ich meinen interaktiven Lo-Fi-Prototyp vor.
-     | In diesem Video stelle ich meinen interaktiven Lofi Prototip vor.  <-- CHECK
-1.00 | Der Gesundheitswächter ist ein mobiles App-Konzept, das Menschen währe
+0.86 | In diesem Video stelle ich meinen interaktiven Lo-Fi-Prototyp vor.
+     | In diesem Video stelle ich meinen interaktiven Lofi Prototyp vor.
+0.96 | Der Gesundheitswächter ist ein mobiles App-Konzept, das Menschen währe
      | Der Gesundheitswächter ist ein mobiles App-Konzept, das Menschen während konzentrierter Ar
-0.88 | Im Mittelpunkt stehen individuell einstellbare Erinnerungen und die se
-     | Im Mittelpunkt stehen individuell einstellbare Erinnerungen und die selbst bestimmte Kontr
+1.00 | Im Mittelpunkt stehen individuell einstellbare Erinnerungen und die se
+     | Im Mittelpunkt stehen individuell einstellbare Erinnerungen und die selbstbestimmte Kontro
 1.00 | Beim ersten Start können Nutzerinnen und Nutzer entscheiden, welche Er
      | Beim ersten Start können Nutzerinnen und Nutzer entscheiden, welche Erinnerungen sie verwe
-0.84 | Zur Auswahl stehen Trinkerinnerungen und Erinnerungen an kurze Pausen.
-     | Zur Auswahl stehen Trink-Erinnerungen und Erinnerungen an kurze Pausen.  <-- CHECK
+1.00 | Zur Auswahl stehen Trinkerinnerungen und Erinnerungen an kurze Pausen.
+     | Zur Auswahl stehen Trinkerinnerungen und Erinnerungen an kurze Pausen.
 1.00 | Beide Arten lassen sich unabhängig voneinander an- und abwählen.
      | Beide Arten lassen sich unabhängig voneinander an und abwählen.
-0.94 | Standardmäßig ist ein Intervall von 60 Minuten für das Trinken und 90 
-     | Standabmäßig ist ein Intervall von 60 Minuten für das Trinken und 90 Minuten für kurze Pau
+1.00 | Standardmäßig ist ein Intervall von 60 Minuten für das Trinken und 90 
+     | Standardmäßig ist ein Intervall von 60 Minuten für das Trinken und 90 Minuten für kurze Pa
 1.00 | Für diese Demonstration bleiben beide Erinnerungsarten aktiviert.
      | Für diese Demonstration bleiben beide Erinnerungsarten aktiviert.
 1.00 | Nach dem Klick auf ‚Weiter‘ erscheint die Startseite.
      | Nach dem Klick auf Weiter erscheint die Startseite.
 1.00 | Dort sind die gewählten Erinnerungen und ihre Intervalle auf einen Bli
      | Dort sind die gewählten Erinnerungen und ihre Intervalle auf einen Blick sichtbar.
-1.00 | Über die Einstellungen können die Zeitintervalle an persönliche Arbeit
-     | Über die Einstellungen können die Zeitintervalle an persönliche Arbeits- und Lerngewohnhei
+0.92 | Über die Einstellungen können die Zeitintervalle an persönliche Arbeit
+     | Über die Einstellung können die Zeitintervalle an persönliche Arbeits- und Lerngewohnheite
 1.00 | Für das Trinken stehen 30, 60 und 90 Minuten zur Auswahl.
      | Für das Trinken stehen 30, 60 und 90 Minuten zur Auswahl.
 1.00 | Ich ändere das Intervall für das Trinken auf 30 Minuten und speichere 
      | Ich ändere das Intervall für das Trinken auf 30 Minuten und speichere die Änderung.
 1.00 | Auf der Startseite wird nun das neue Intervall für das Trinken von 30 
      | Auf der Startseite wird nun das neue Intervall für das Trinken von 30 Minuten angezeigt.
-0.95 | Im Prototyp ist jede Intervalländerung als eigener Ablauf umgesetzt. F
+1.00 | Im Prototyp ist jede Intervalländerung als eigener Ablauf umgesetzt. F
      | Im Prototyp ist jede Intervalländerung als eigener Ablauf umgesetzt. Für das Pauseninterva
-0.91 | Die Pausenerinnerungen können auf 60, 90 oder 120 Minuten eingestellt 
-     | Die Pausenrennerungen können auf 60, 90 oder 120 Minuten eingestellt werden.
+1.00 | Die Pausenerinnerungen können auf 60, 90 oder 120 Minuten eingestellt 
+     | Die Pausenerinnerungen können auf 60, 90 oder 120 Minuten eingestellt werden.
 1.00 | Das Intervall für das Trinken bleibt bei 60 Minuten. Das Pauseninterva
      | Das Intervall für das Trinken bleibt bei 60 Minuten. Das Pausenintervall ändere ich auf 12
 1.00 | Nach dem Speichern zeigt die Startseite das neue Pausenintervall von 1
      | Nach dem Speichern zeigt die Startseite das neue Pausenintervall von 120 Minuten.
 1.00 | So können Nutzerinnen und Nutzer selbst bestimmen, wie häufig sie erin
      | So können Nutzerinnen und Nutzer selbst bestimmen, wie häufig sie erinnert werden möchten.
-0.90 | Der Gesundheitswächter bietet zwei Möglichkeiten, auf eine Trinkerinne
-     | Der Gesundheitswächter bietet zwei Möglichkeiten, auf eine Trinkgerinnerung zu reagieren.
+0.86 | Der Gesundheitswächter bietet zwei Möglichkeiten, auf eine Trinkerinne
+     | Der Gesundheitswächter bietet zwei Möglichkeiten, auf eine trinke Erinnerung zu reagieren.
 1.00 | Wenn eine Unterbrechung gerade ungünstig ist, kann der Hinweis kurzfri
      | Wenn eine Unterbrechung gerade ungünstig ist, kann der Hinweis kurzfristig verschoben werd
-0.90 | Im Prototyp wird die Erinnerung über eine Demo-Schaltfläche geöffnet.
-     | Im Prototip wird die Erinnerung über eine Demo-Schaltfläche geöffnet.
-0.88 | Ich wähle die Option ‚In 5 Min. erinnern‘.
-     | Ich wähle die Option in 5 Minuten erinnern.
+1.00 | Im Prototyp wird die Erinnerung über die Schaltfläche ‚Demo: Trinkerin
+     | Im Prototyp wird die Erinnerung über die schaltfläche Demo, Trinkerinnerung anzeigen geöff
+0.75 | Ich wähle die Option ‚In 5 Min. erinnern‘.
+     | Ich wähle die Option in fünf Minuten erinnern.  <-- CHECK
 1.00 | Anschließend erscheint eine Bestätigung der gewählten Aktion.
      | Anschließend erscheint eine Bestätigung der gewählten Aktion.
 1.00 | Diese Funktion soll mehr Flexibilität ermöglichen, ohne die Nutzerinne
      | Diese Funktion soll mehr Flexibilität ermöglichen, ohne die Nutzerinnen und Nutzer zu eine
 0.89 | Alternativ kann die Trinkerinnerung direkt als erledigt markiert werde
-     | Alternativ kann die Trinkerinnerung direkt als erledigt magiert werden.
-1.00 | Dazu öffne ich den Erinnerungsbildschirm erneut und wähle die Schaltfl
-     | Dazu öffne ich den Erinnerungsbildschirm erneut und wähle die Schaltfläche erledigt.
-0.88 | Die erfolgreiche Auswahl wird durch eine Bestätigung dargestellt.
-     | Die erfolgreiche Auswahn wird durch eine Bestätigung dargestellt.
+     | Alternativ kann die Trinkeränderung direkt als erledigt markiert werden.
+0.91 | Dazu öffne ich die Erinnerung erneut und wähle die Option ‚Erledigt‘.
+     | Dazu öffne ich die Erinnerungen erneut und wähle die Option erledigt.
+1.00 | Die erfolgreiche Auswahl wird durch eine Bestätigung dargestellt.
+     | Die erfolgreiche Auswahl wird durch eine Bestätigung dargestellt.
 0.86 | Mit den beiden Optionen ‚Erledigt‘ und ‚In 5 Min. erinnern‘ bietet die
-     | Mit den beiden Optionen erledigt und in fünf Minuten erinnert bietet die App eine einfache
+     | Mit den beiden Optionen erledigt und in fünf Minuten erinnern, bietet die App eine einfach
 0.84 | Ein weiteres zentrales Element ist der manuell steuerbare Fokusmodus.
-     | Ein weiteres zentrales Element ist der manuell steuerbare Fokus-Modus.  <-- CHECK
-0.90 | Er richtet sich an Situationen, in denen Nutzerinnen und Nutzer möglic
-     | Errichtet sich an Situationen, in denen Nutzerinnen und Nutzer möglichst ungestört arbeite
+     | Ein weiteres zentrales Element ist der Manuell steuerbare Fokus-Modus.  <-- CHECK
+0.94 | Er ist für Situationen gedacht, in denen Nutzerinnen und Nutzer ohne S
+     | Er ist für Situationen gedacht, in den Nutzerinnen und Nutzer ohne Störungen arbeiten oder
 0.82 | Über die Startseite kann der Fokusmodus aktiviert werden.
-     | Über die Startseite kann der Fokus-Modus aktiviert werden.  <-- CHECK
+     | Über die Startseite kann der Focus-Modus aktiviert werden.  <-- CHECK
 1.00 | Während der Fokusphase werden die regulären Erinnerungen auf der Oberf
      | Während der Fokusphase werden die regulären Erinnerungen auf der Oberfläche als zurückgest
-0.83 | Die Nutzerinnen und Nutzer können selbst entscheiden, wann sie den Fok
-     | Die Nutzerinnen und Mützer können selbst entscheiden, wann sie den Fokus-Modus wieder verl  <-- CHECK
+0.90 | Die Nutzerinnen und Nutzer können selbst entscheiden, wann sie den Fok
+     | Die Nutzerinnen und Nutzer können selbst entscheiden, wann sie den Focus-Modus wieder verl
 0.86 | Mit ‚Fokusmodus beenden‘ kehrt die App zur regulären Startseite zurück
-     | Mit Focus-Modus beenden, kehrt die App zur regulären Startseite zurück.
-0.90 | Bei der Ersteinrichtung besteht außerdem die Möglichkeit, keine Erinne
-     | Bei der Ersteinerichtung besteht außerdem die Möglichkeit, keine Erinnerungen auszuwählen.
+     | Mit Fokus-Modus beenden kehrt die App zur regulären Startseite zurück.
+1.00 | Bei der Ersteinrichtung besteht außerdem die Möglichkeit, keine Erinne
+     | Bei der Ersteinrichtung besteht außerdem die Möglichkeit, keine Erinnerungen auszuwählen.
 1.00 | In diesem Fall kann die Einrichtung ohne aktive Erinnerungsarten abges
      | In diesem Fall kann die Einrichtung ohne aktive Erinnerungsarten abgeschlossen werden.
 1.00 | Die Startseite zeigt anschließend einen entsprechenden Leerzustand.
      | Die Startseite zeigt anschließend einen entsprechenden Leerzustand.
 0.93 | Damit wird deutlich, dass die Verwendung der Erinnerungen eine bewusst
-     | Damit wird deutlich, dass die Verwendung der Erinnerungen eine bewusste Entscheidung währe
-0.79 | Zusammenfassend zeigt der Lo-Fi-Prototyp vier zentrale Interaktionsber
-     | Zusammenfassend zeigt der Lofi Prototyp vier zentrale Interaktionsbereiche, die Auswahl vo  <-- CHECK
-0.77 | Die Interaktionen sind in Figma klickbar umgesetzt.
-     | Die Interaktionen sind infilgmal klickbar umgesetzt.  <-- CHECK
-0.79 | Automatische Benachrichtigungen und zeitgesteuerte Abläufe werden in d
-     | Automatische Benachrichtigungen und zeitisch steuerte Abläufe werden in dieser Proto-Pfess  <-- CHECK
-0.93 | Der Prototyp dient dazu, zentrale Bedienabläufe und das zugrunde liege
-     | Der Prototip dient dazu, zentrale Bedienabläufe und das zugrunde liegende UX-Konzept nachv
-sentences below 0.85: 8 of 43
+     | Damit wird deutlich, dass die Verwendung der Erinnerung eine bewusste Entscheidung während
+0.81 | Zusammenfassend zeigt der Lo-Fi-Prototyp vier zentrale Interaktionsber
+     | Zusammenfassend zeigt der Lofi Prototyp 4-Zentrale Interaktionsbereiche, die Auswahl von E  <-- CHECK
+1.00 | Alle Interaktionen sind in Figma als klickbare Verbindungen umgesetzt.
+     | Alle Interaktionen sind in Figma als klickbare Verbindungen umgesetzt.
+0.92 | Automatische Benachrichtigungen und zeitgesteuerte Abläufe werden in d
+     | Automatische Benachrichtigungen und zeitgesteuerte Abläufe werden in dieser Prototypfasion
+0.86 | Der Prototyp dient dazu, zentrale Bedienabläufe und das zugrunde liege
+     | Der Protote dient dazu, zentrale Bedienerbläufe und das zugrunde liegende UX-Konzept nachv
+sentences below 0.85: 4 of 43

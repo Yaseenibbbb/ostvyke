@@ -1,8 +1,1 @@
-chunk 1: 0/2061 0s
-chunk 1: 300/2061 36s
-chunk 1: 600/2061 71s
-chunk 1: 900/2061 108s
-chunk 1: 1200/2061 145s
-chunk 1: 1500/2061 182s
-chunk 1: 1800/2061 219s
-chunk 1 done 2061 frames
+chunk 1: 0/2149 0s

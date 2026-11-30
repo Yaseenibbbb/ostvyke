@@ -9,7 +9,8 @@ import hashlib, json, os, re, subprocess, wave
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PIPER = os.path.join(ROOT, '..', '.venv', 'bin', 'piper')
-VOICE = os.path.join(ROOT, '..', 'voices', 'de_DE-thorsten-high.onnx')
+VOICE = os.path.join(ROOT, '..', 'voices', 'de_DE-kerstin-medium.onnx')
+PITCH = 2 ** (2 / 12)  # +2 semitones, formants preserved: a younger female register
 CACHE = os.path.join(ROOT, 'tts'); os.makedirs(CACHE, exist_ok=True)
 SR = 22050
 
@@ -28,17 +29,20 @@ R = {  # click targets (x, y, w, h) per source frame -> destination, from the pr
 }
 
 def tts_text(s):
-    s = s.replace('In 5 Min. erinnern', 'In fünf Minuten erinnern').replace('Trinkerinnerungen', 'Trink-Erinnerungen').replace('Pausenintervall', 'Pausen-Intervall')
+    s = s.replace('In 5 Min. erinnern', 'In fünf Minuten erinnern').replace('Trinkerinnerung', 'Trink-Erinnerung').replace('Erinnerungsbildschirm', 'Erinnerungs-Bildschirm').replace('Schaltfläche', 'Schalt-Fläche').replace('Klick auf', 'Klick, auf').replace('Pausenintervall', 'Pausen-Intervall')
     s = s.replace('App-Konzept', 'Äpp-Konzept').replace(' App ', ' Äpp ')
     s = re.sub(r'(\d+) → (\d+)', r'\1 auf \2', s)
     return s.replace('‚', '').replace('‘', '')
 
 def synth(text):
     t = tts_text(text)
-    key = hashlib.sha1(t.encode()).hexdigest()[:16]
+    key = hashlib.sha1((VOICE + str(PITCH) + t).encode()).hexdigest()[:16]
     p = os.path.join(CACHE, key + '.wav')
     if not os.path.exists(p):
-        subprocess.run([PIPER, '-m', VOICE, '-f', p, '--length-scale', '1.04', '--sentence-silence', '0'], input=t.encode(), check=True, capture_output=True)
+        raw = p + '.raw.wav'
+        subprocess.run([PIPER, '-m', VOICE, '-f', raw, '--length-scale', '1.0', '--sentence-silence', '0'], input=t.encode(), check=True, capture_output=True)
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', raw, '-af', f'rubberband=pitch={PITCH}:formant=preserved', '-ar', str(SR), '-ac', '1', p], check=True)
+        os.remove(raw)
     w = wave.open(p); d = w.getnframes() / w.getframerate(); w.close()
     return p, d
 
@@ -75,20 +79,20 @@ SCENES = [
  dict(id='postpone', num='03', title='Trinkerinnerung verschieben', desc='Passt eine Unterbrechung gerade nicht, lässt sich der Hinweis verschieben.', screen='02A', restart='Ausgangspunkt · Startseite', beats=[
    dict(say='Der Gesundheitswächter bietet zwei Möglichkeiten, auf eine Trinkerinnerung zu reagieren.', do=[(0.6, 'point', 'demo')]),
    dict(say='Wenn eine Unterbrechung gerade ungünstig ist, kann der Hinweis kurzfristig verschoben werden.'),
-   dict(say='Im Prototyp wird die Erinnerung über eine Demo-Schaltfläche geöffnet.', do=[(0.2, 'key', 'Erinnerung im Prototyp manuell demonstrieren'), (0.7, 'click', 'demo', '04')], min=4.6),
+   dict(say='Im Prototyp wird die Erinnerung über die Schaltfläche ‚Demo: Trinkerinnerung anzeigen‘ geöffnet.', do=[(0.2, 'key', 'Erinnerung im Prototyp manuell demonstrieren'), (0.7, 'click', 'demo', '04')], min=4.6),
    dict(say='Ich wähle die Option ‚In 5 Min. erinnern‘.', do=[(0.2, 'key', 'Option: In 5 Min. erinnern'), (0.5, 'click', 'in5', '05B')], min=3.0),
    dict(say='Anschließend erscheint eine Bestätigung der gewählten Aktion.', do=[(0.3, 'key', 'Bestätigung der Auswahl')], min=3.6),
    dict(say='Diese Funktion soll mehr Flexibilität ermöglichen, ohne die Nutzerinnen und Nutzer zu einer sofortigen Unterbrechung zu zwingen.'),
  ]),
  dict(id='done', num='04', title='Erinnerung bestätigen', desc='Eine Trinkerinnerung kann direkt als erledigt markiert werden.', screen='02A', restart='Ausgangspunkt · Startseite', beats=[
    dict(say='Alternativ kann die Trinkerinnerung direkt als erledigt markiert werden.', do=[(0.6, 'point', 'demo')]),
-   dict(say='Dazu öffne ich den Erinnerungsbildschirm erneut und wähle die Schaltfläche ‚Erledigt‘.', do=[(0.4, 'click', 'demo', '04'), (2.6, 'key', 'Option: Erledigt'), (3.3, 'click', 'erledigt', '05A')], min=5.0),
+   dict(say='Dazu öffne ich die Erinnerung erneut und wähle die Option ‚Erledigt‘.', do=[(0.4, 'click', 'demo', '04'), (2.6, 'key', 'Option: Erledigt'), (3.3, 'click', 'erledigt', '05A')], min=5.0),
    dict(say='Die erfolgreiche Auswahl wird durch eine Bestätigung dargestellt.', do=[(0.3, 'key', 'Direktes Feedback nach der Aktion')], min=3.6),
    dict(say='Mit den beiden Optionen ‚Erledigt‘ und ‚In 5 Min. erinnern‘ bietet die App eine einfache Möglichkeit, situationsabhängig auf eine Erinnerung zu reagieren.'),
  ]),
  dict(id='focus', num='05', title='Ungestört arbeiten im Fokusmodus', desc='Der Fokusmodus wird manuell gestartet und beendet.', screen='02A', restart='Ausgangspunkt · Startseite', beats=[
    dict(say='Ein weiteres zentrales Element ist der manuell steuerbare Fokusmodus.', do=[(0.6, 'point', 'fokus')]),
-   dict(say='Er richtet sich an Situationen, in denen Nutzerinnen und Nutzer möglichst ungestört arbeiten oder lernen möchten.'),
+   dict(say='Er ist für Situationen gedacht, in denen Nutzerinnen und Nutzer ohne Störungen arbeiten oder lernen möchten.'),
    dict(say='Über die Startseite kann der Fokusmodus aktiviert werden.', do=[(0.2, 'key', 'Manuell aktivieren'), (0.6, 'click', 'fokus', '03')], min=3.6),
    dict(say='Während der Fokusphase werden die regulären Erinnerungen auf der Oberfläche als zurückgestellt angezeigt.', do=[(0.4, 'key', 'Erinnerungen während der Fokusphase zurückgestellt'), (0.6, 'point', 'trinken'), (2.8, 'point', 'pause')], min=5.6),
    dict(say='Die Nutzerinnen und Nutzer können selbst entscheiden, wann sie den Fokusmodus wieder verlassen möchten.', do=[(1.0, 'point', 'beenden')]),
@@ -102,7 +106,7 @@ SCENES = [
  ]),
  dict(id='summary', num='', title='Zusammenfassung', screen=None, beats=[
    dict(say='Zusammenfassend zeigt der Lo-Fi-Prototyp vier zentrale Interaktionsbereiche: die Auswahl von Erinnerungen, individuell einstellbare Zeitintervalle, das Bestätigen oder Verschieben von Trinkerinnerungen sowie einen manuell aktivierbaren Fokusmodus.'),
-   dict(say='Die Interaktionen sind im Figma-Prototyp klickbar umgesetzt.'),
+   dict(say='Alle Interaktionen sind in Figma als klickbare Verbindungen umgesetzt.'),
    dict(say='Automatische Benachrichtigungen und zeitgesteuerte Abläufe werden in dieser Prototypversion noch nicht technisch ausgeführt.'),
    dict(say='Der Prototyp dient dazu, zentrale Bedienabläufe und das zugrunde liegende UX-Konzept nachvollziehbar darzustellen.'),
  ]),

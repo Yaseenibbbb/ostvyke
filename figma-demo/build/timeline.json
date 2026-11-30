@@ -7,7 +7,7 @@
    "sub": "Interaktiver Lo-Fi-Prototyp",
    "desc": null,
    "t0": 1.2,
-   "t1": 23.760181405895693
+   "t1": 24.805079365079365
   },
   {
    "id": "setup",
@@ -15,8 +15,8 @@
    "title": "Erinnerungen einrichten",
    "sub": null,
    "desc": "Trinken und kurze Pausen können unabhängig voneinander ausgewählt werden.",
-   "t0": 24.310181405895694,
-   "t1": 61.826598639455796
+   "t0": 25.355079365079366,
+   "t1": 65.1289569160998
   },
   {
    "id": "settings",
@@ -24,8 +24,8 @@
    "title": "Erinnerungsintervalle anpassen",
    "sub": null,
    "desc": "Die Intervalle lassen sich an persönliche Arbeits- und Lerngewohnheiten anpassen.",
-   "t0": 62.3765986394558,
-   "t1": 121.73324263038552
+   "t0": 65.67895691609979,
+   "t1": 124.2133333333334
   },
   {
    "id": "postpone",
@@ -33,8 +33,8 @@
    "title": "Trinkerinnerung verschieben",
    "sub": null,
    "desc": "Passt eine Unterbrechung gerade nicht, lässt sich der Hinweis verschieben.",
-   "t0": 122.28324263038552,
-   "t1": 154.24712018140588
+   "t0": 124.76333333333339,
+   "t1": 159.23160997732427
   },
   {
    "id": "done",
@@ -42,8 +42,8 @@
    "title": "Erinnerung bestätigen",
    "sub": null,
    "desc": "Eine Trinkerinnerung kann direkt als erledigt markiert werden.",
-   "t0": 154.79712018140586,
-   "t1": 178.61251700680268
+   "t0": 159.78160997732425,
+   "t1": 184.75709750566892
   },
   {
    "id": "focus",
@@ -51,8 +51,8 @@
    "title": "Ungestört arbeiten im Fokusmodus",
    "sub": null,
    "desc": "Der Fokusmodus wird manuell gestartet und beendet.",
-   "t0": 179.16251700680266,
-   "t1": 213.22054421768695
+   "t0": 185.3070975056689,
+   "t1": 220.0965532879818
   },
   {
    "id": "alt",
@@ -60,8 +60,8 @@
    "title": "Alternative Einrichtung",
    "sub": null,
    "desc": "Die Einrichtung lässt sich auch ganz ohne Erinnerungen abschließen.",
-   "t0": 213.77054421768693,
-   "t1": 235.4697052154193
+   "t0": 220.6465532879818,
+   "t1": 244.09791383219945
   },
   {
    "id": "summary",
@@ -69,8 +69,8 @@
    "title": "Zusammenfassung",
    "sub": null,
    "desc": null,
-   "t0": 236.0197052154193,
-   "t1": 269.757505668934
+   "t0": 244.64791383219944,
+   "t1": 281.49718820861665
   }
  ],
  "screens": [
@@ -80,155 +80,155 @@
    "cut": "none"
   },
   {
-   "t": 36.57621315192744,
+   "t": 38.26478458049887,
    "f": "4:106",
    "cut": "none"
   },
   {
-   "t": 37.87621315192744,
+   "t": 39.564784580498866,
    "f": "4:84",
    "cut": "none"
   },
   {
-   "t": 39.176213151927435,
+   "t": 40.86478458049886,
    "f": "4:128",
    "cut": "none"
   },
   {
-   "t": 40.47621315192744,
+   "t": 42.16478458049887,
    "f": "4:84",
    "cut": "none"
   },
   {
-   "t": 54.45646258503402,
+   "t": 57.236371882086175,
    "f": "64:1858",
    "cut": "none"
   },
   {
-   "t": 64.9965986394558,
+   "t": 68.2989569160998,
    "f": "22:762",
    "cut": "none"
   },
   {
-   "t": 70.93022675736964,
+   "t": 73.77979591836738,
    "f": "32:840",
    "cut": "none"
   },
   {
-   "t": 76.71446712018142,
+   "t": 78.79777777777781,
    "f": "42:1039",
    "cut": "none"
   },
   {
-   "t": 79.01446712018144,
+   "t": 81.09777777777782,
    "f": "51:1279",
    "cut": "none"
   },
   {
-   "t": 86.33505668934244,
+   "t": 88.2810884353742,
    "f": "64:1858",
    "cut": "fade"
   },
   {
-   "t": 96.67956916099777,
+   "t": 98.99712018140595,
    "f": "22:762",
    "cut": "none"
   },
   {
-   "t": 98.27956916099777,
+   "t": 100.59712018140594,
    "f": "32:840",
    "cut": "none"
   },
   {
-   "t": 99.67956916099777,
+   "t": 101.99712018140595,
    "f": "42:1154",
    "cut": "none"
   },
   {
-   "t": 102.94167800453518,
+   "t": 105.2127891156463,
    "f": "137:1155",
    "cut": "none"
   },
   {
-   "t": 105.04167800453519,
+   "t": 107.31278911564631,
    "f": "60:1607",
    "cut": "none"
   },
   {
-   "t": 107.24167800453517,
+   "t": 109.5127891156463,
    "f": "60:1731",
    "cut": "none"
   },
   {
-   "t": 122.28324263038552,
+   "t": 124.76333333333339,
    "f": "64:1858",
    "cut": "fade"
   },
   {
-   "t": 135.0957142857143,
+   "t": 138.59748299319733,
    "f": "22:609",
    "cut": "none"
   },
   {
-   "t": 139.9457142857143,
+   "t": 144.55959183673474,
    "f": "22:675",
    "cut": "none"
   },
   {
-   "t": 154.79712018140586,
+   "t": 159.78160997732425,
    "f": "64:1858",
    "cut": "fade"
   },
   {
-   "t": 161.21714285714285,
+   "t": 166.60798185941044,
    "f": "22:609",
    "cut": "none"
   },
   {
-   "t": 164.11714285714285,
+   "t": 169.50798185941045,
    "f": "22:653",
    "cut": "none"
   },
   {
-   "t": 179.16251700680266,
+   "t": 185.3070975056689,
    "f": "64:1858",
    "cut": "fade"
   },
   {
-   "t": 193.05920634920628,
+   "t": 199.63335600907027,
    "f": "15:565",
    "cut": "none"
   },
   {
-   "t": 209.34054421768695,
+   "t": 216.2165532879818,
    "f": "14:521",
    "cut": "none"
   },
   {
-   "t": 213.77054421768693,
+   "t": 220.6465532879818,
    "f": "4:84",
    "cut": "fade"
   },
   {
-   "t": 216.39054421768697,
+   "t": 223.26655328798182,
    "f": "4:128",
    "cut": "none"
   },
   {
-   "t": 217.99054421768696,
+   "t": 224.86655328798182,
    "f": "4:171",
    "cut": "none"
   },
   {
-   "t": 222.00961451247153,
+   "t": 229.09460317460312,
    "f": "99:227",
    "cut": "none"
   }
  ],
  "cursor": [
   {
-   "t0": 25.61018140589569,
-   "t1": 26.36018140589569,
+   "t0": 26.655079365079363,
+   "t1": 27.405079365079363,
    "a": [
     300,
     900
@@ -239,8 +239,8 @@
    ]
   },
   {
-   "t0": 35.656213151927446,
-   "t1": 36.406213151927446,
+   "t0": 37.344784580498875,
+   "t1": 38.094784580498875,
    "a": [
     195.0,
     446.0
@@ -251,8 +251,8 @@
    ]
   },
   {
-   "t0": 36.95621315192744,
-   "t1": 37.70621315192744,
+   "t0": 38.64478458049887,
+   "t1": 39.39478458049887,
    "a": [
     195.0,
     550.0
@@ -263,8 +263,8 @@
    ]
   },
   {
-   "t0": 38.25621315192744,
-   "t1": 39.00621315192744,
+   "t0": 39.94478458049887,
+   "t1": 40.69478458049887,
    "a": [
     195.0,
     550.0
@@ -275,8 +275,8 @@
    ]
   },
   {
-   "t0": 39.556213151927444,
-   "t1": 40.306213151927444,
+   "t0": 41.24478458049887,
+   "t1": 41.99478458049887,
    "a": [
     195.0,
     446.0
@@ -287,8 +287,8 @@
    ]
   },
   {
-   "t0": 53.53646258503402,
-   "t1": 54.28646258503402,
+   "t0": 56.31637188208618,
+   "t1": 57.06637188208618,
    "a": [
     195.0,
     446.0
@@ -299,8 +299,8 @@
    ]
   },
   {
-   "t0": 64.0765986394558,
-   "t1": 64.8265986394558,
+   "t0": 67.3789569160998,
+   "t1": 68.1289569160998,
    "a": [
     195.5,
     722.0
@@ -311,8 +311,8 @@
    ]
   },
   {
-   "t0": 70.01022675736964,
-   "t1": 70.76022675736964,
+   "t0": 72.85979591836738,
+   "t1": 73.60979591836738,
    "a": [
     195.5,
     662.0
@@ -323,8 +323,8 @@
    ]
   },
   {
-   "t0": 75.79446712018142,
-   "t1": 76.54446712018142,
+   "t0": 77.87777777777781,
+   "t1": 78.62777777777781,
    "a": [
     196.0,
     465.0
@@ -335,8 +335,8 @@
    ]
   },
   {
-   "t0": 78.09446712018143,
-   "t1": 78.84446712018143,
+   "t0": 80.17777777777782,
+   "t1": 80.92777777777782,
    "a": [
     196.0,
     503.0
@@ -347,8 +347,8 @@
    ]
   },
   {
-   "t0": 95.75956916099777,
-   "t1": 96.50956916099777,
+   "t0": 98.07712018140595,
+   "t1": 98.82712018140595,
    "a": [
     194.5,
     680.0
@@ -359,8 +359,8 @@
    ]
   },
   {
-   "t0": 97.35956916099776,
-   "t1": 98.10956916099776,
+   "t0": 99.67712018140594,
+   "t1": 100.42712018140594,
    "a": [
     195.5,
     662.0
@@ -371,8 +371,8 @@
    ]
   },
   {
-   "t0": 98.75956916099777,
-   "t1": 99.50956916099777,
+   "t0": 101.07712018140595,
+   "t1": 101.82712018140595,
    "a": [
     196.0,
     465.0
@@ -383,8 +383,8 @@
    ]
   },
   {
-   "t0": 102.02167800453518,
-   "t1": 102.77167800453518,
+   "t0": 104.2927891156463,
+   "t1": 105.0427891156463,
    "a": [
     196.0,
     541.0
@@ -395,8 +395,8 @@
    ]
   },
   {
-   "t0": 104.12167800453518,
-   "t1": 104.87167800453518,
+   "t0": 106.39278911564631,
+   "t1": 107.14278911564631,
    "a": [
     196.0,
     602.0
@@ -407,8 +407,8 @@
    ]
   },
   {
-   "t0": 106.32167800453517,
-   "t1": 107.07167800453517,
+   "t0": 108.5927891156463,
+   "t1": 109.3427891156463,
    "a": [
     195.0,
     607.0
@@ -419,8 +419,8 @@
    ]
   },
   {
-   "t0": 123.78324263038552,
-   "t1": 124.53324263038552,
+   "t0": 126.26333333333339,
+   "t1": 127.01333333333339,
    "a": [
     194.5,
     680.0
@@ -431,8 +431,8 @@
    ]
   },
   {
-   "t0": 134.1757142857143,
-   "t1": 134.9257142857143,
+   "t0": 137.67748299319732,
+   "t1": 138.42748299319732,
    "a": [
     195.5,
     781.0
@@ -443,8 +443,8 @@
    ]
   },
   {
-   "t0": 139.0257142857143,
-   "t1": 139.7757142857143,
+   "t0": 143.63959183673472,
+   "t1": 144.38959183673472,
    "a": [
     195.5,
     781.0
@@ -455,8 +455,8 @@
    ]
   },
   {
-   "t0": 156.29712018140586,
-   "t1": 157.04712018140586,
+   "t0": 161.28160997732425,
+   "t1": 162.03160997732425,
    "a": [
     195.5,
     722.0
@@ -467,8 +467,8 @@
    ]
   },
   {
-   "t0": 160.29714285714283,
-   "t1": 161.04714285714283,
+   "t0": 165.68798185941043,
+   "t1": 166.43798185941043,
    "a": [
     195.5,
     781.0
@@ -479,8 +479,8 @@
    ]
   },
   {
-   "t0": 163.19714285714284,
-   "t1": 163.94714285714284,
+   "t0": 168.58798185941043,
+   "t1": 169.33798185941043,
    "a": [
     195.5,
     781.0
@@ -491,8 +491,8 @@
    ]
   },
   {
-   "t0": 180.66251700680266,
-   "t1": 181.41251700680266,
+   "t0": 186.8070975056689,
+   "t1": 187.5570975056689,
    "a": [
     195.5,
     662.0
@@ -503,8 +503,8 @@
    ]
   },
   {
-   "t0": 192.13920634920626,
-   "t1": 192.88920634920626,
+   "t0": 198.71335600907025,
+   "t1": 199.46335600907025,
    "a": [
     195.5,
     722.0
@@ -515,56 +515,8 @@
    ]
   },
   {
-   "t0": 196.18920634920624,
-   "t1": 196.93920634920624,
-   "a": [
-    195.5,
-    722.0
-   ],
-   "b": [
-    195.0,
-    446.0
-   ]
-  },
-  {
-   "t0": 198.38920634920626,
-   "t1": 199.13920634920626,
-   "a": [
-    195.0,
-    446.0
-   ],
-   "b": [
-    195.0,
-    550.0
-   ]
-  },
-  {
-   "t0": 202.94868480725611,
-   "t1": 203.69868480725611,
-   "a": [
-    195.0,
-    550.0
-   ],
-   "b": [
-    195.5,
-    722.0
-   ]
-  },
-  {
-   "t0": 208.42054421768694,
-   "t1": 209.17054421768694,
-   "a": [
-    195.5,
-    722.0
-   ],
-   "b": [
-    195.5,
-    722.0
-   ]
-  },
-  {
-   "t0": 215.47054421768695,
-   "t1": 216.22054421768695,
+   "t0": 202.76335600907024,
+   "t1": 203.51335600907024,
    "a": [
     195.5,
     722.0
@@ -575,8 +527,8 @@
    ]
   },
   {
-   "t0": 217.07054421768694,
-   "t1": 217.82054421768694,
+   "t0": 204.96335600907025,
+   "t1": 205.71335600907025,
    "a": [
     195.0,
     446.0
@@ -587,8 +539,56 @@
    ]
   },
   {
-   "t0": 221.0896145124715,
-   "t1": 221.8396145124715,
+   "t0": 209.60410430838996,
+   "t1": 210.35410430838996,
+   "a": [
+    195.0,
+    550.0
+   ],
+   "b": [
+    195.5,
+    722.0
+   ]
+  },
+  {
+   "t0": 215.2965532879818,
+   "t1": 216.0465532879818,
+   "a": [
+    195.5,
+    722.0
+   ],
+   "b": [
+    195.5,
+    722.0
+   ]
+  },
+  {
+   "t0": 222.3465532879818,
+   "t1": 223.0965532879818,
+   "a": [
+    195.5,
+    722.0
+   ],
+   "b": [
+    195.0,
+    446.0
+   ]
+  },
+  {
+   "t0": 223.9465532879818,
+   "t1": 224.6965532879818,
+   "a": [
+    195.0,
+    446.0
+   ],
+   "b": [
+    195.0,
+    550.0
+   ]
+  },
+  {
+   "t0": 228.1746031746031,
+   "t1": 228.9246031746031,
    "a": [
     195.0,
     550.0
@@ -601,7 +601,7 @@
  ],
  "clicks": [
   {
-   "t": 36.45621315192744,
+   "t": 38.14478458049887,
    "x": 195.0,
    "y": 550.0,
    "rect": [
@@ -614,7 +614,7 @@
    "dest": "01B"
   },
   {
-   "t": 37.75621315192744,
+   "t": 39.44478458049887,
    "x": 195.0,
    "y": 550.0,
    "rect": [
@@ -627,7 +627,7 @@
    "dest": "01A"
   },
   {
-   "t": 39.05621315192744,
+   "t": 40.744784580498866,
    "x": 195.0,
    "y": 446.0,
    "rect": [
@@ -640,7 +640,7 @@
    "dest": "01C"
   },
   {
-   "t": 40.35621315192744,
+   "t": 42.04478458049887,
    "x": 195.0,
    "y": 446.0,
    "rect": [
@@ -653,7 +653,7 @@
    "dest": "01A"
   },
   {
-   "t": 54.33646258503402,
+   "t": 57.11637188208618,
    "x": 195.5,
    "y": 722.0,
    "rect": [
@@ -666,7 +666,7 @@
    "dest": "02A"
   },
   {
-   "t": 64.87659863945579,
+   "t": 68.17895691609979,
    "x": 195.5,
    "y": 662.0,
    "rect": [
@@ -679,7 +679,7 @@
    "dest": "06"
   },
   {
-   "t": 70.81022675736963,
+   "t": 73.65979591836738,
    "x": 196.0,
    "y": 465.0,
    "rect": [
@@ -692,7 +692,7 @@
    "dest": "06A"
   },
   {
-   "t": 76.59446712018142,
+   "t": 78.6777777777778,
    "x": 196.0,
    "y": 503.0,
    "rect": [
@@ -705,7 +705,7 @@
    "dest": "06-30"
   },
   {
-   "t": 78.89446712018143,
+   "t": 80.97777777777782,
    "x": 194.5,
    "y": 680.0,
    "rect": [
@@ -718,7 +718,7 @@
    "dest": "02B"
   },
   {
-   "t": 96.55956916099777,
+   "t": 98.87712018140594,
    "x": 195.5,
    "y": 662.0,
    "rect": [
@@ -731,7 +731,7 @@
    "dest": "06"
   },
   {
-   "t": 98.15956916099776,
+   "t": 100.47712018140594,
    "x": 196.0,
    "y": 465.0,
    "rect": [
@@ -744,7 +744,7 @@
    "dest": "06A"
   },
   {
-   "t": 99.55956916099777,
+   "t": 101.87712018140594,
    "x": 196.0,
    "y": 541.0,
    "rect": [
@@ -757,7 +757,7 @@
    "dest": "06-60"
   },
   {
-   "t": 102.82167800453517,
+   "t": 105.0927891156463,
    "x": 196.0,
    "y": 602.0,
    "rect": [
@@ -770,7 +770,7 @@
    "dest": "06B-t60"
   },
   {
-   "t": 104.92167800453518,
+   "t": 107.1927891156463,
    "x": 195.0,
    "y": 607.0,
    "rect": [
@@ -783,7 +783,7 @@
    "dest": "06-P120"
   },
   {
-   "t": 107.12167800453517,
+   "t": 109.3927891156463,
    "x": 194.5,
    "y": 680.0,
    "rect": [
@@ -796,7 +796,7 @@
    "dest": "02E"
   },
   {
-   "t": 134.9757142857143,
+   "t": 138.47748299319733,
    "x": 195.5,
    "y": 781.0,
    "rect": [
@@ -809,7 +809,7 @@
    "dest": "04"
   },
   {
-   "t": 139.8257142857143,
+   "t": 144.43959183673473,
    "x": 195.5,
    "y": 722.0,
    "rect": [
@@ -822,7 +822,7 @@
    "dest": "05B"
   },
   {
-   "t": 161.09714285714284,
+   "t": 166.48798185941044,
    "x": 195.5,
    "y": 781.0,
    "rect": [
@@ -835,7 +835,7 @@
    "dest": "04"
   },
   {
-   "t": 163.99714285714285,
+   "t": 169.38798185941044,
    "x": 195.5,
    "y": 662.0,
    "rect": [
@@ -848,7 +848,7 @@
    "dest": "05A"
   },
   {
-   "t": 192.93920634920627,
+   "t": 199.51335600907026,
    "x": 195.5,
    "y": 722.0,
    "rect": [
@@ -861,7 +861,7 @@
    "dest": "03"
   },
   {
-   "t": 209.22054421768695,
+   "t": 216.0965532879818,
    "x": 195.5,
    "y": 722.0,
    "rect": [
@@ -874,7 +874,7 @@
    "dest": "02D60"
   },
   {
-   "t": 216.27054421768696,
+   "t": 223.14655328798182,
    "x": 195.0,
    "y": 446.0,
    "rect": [
@@ -887,7 +887,7 @@
    "dest": "01C"
   },
   {
-   "t": 217.87054421768696,
+   "t": 224.7465532879818,
    "x": 195.0,
    "y": 550.0,
    "rect": [
@@ -900,7 +900,7 @@
    "dest": "01D"
   },
   {
-   "t": 221.88961451247152,
+   "t": 228.97460317460312,
    "x": 195.5,
    "y": 722.0,
    "rect": [
@@ -915,413 +915,413 @@
  ],
  "keys": [
   {
-   "t": 31.13111111111111,
+   "t": 32.49460317460318,
    "text": "Individuelle Auswahl beim ersten Start",
    "scene": "setup"
   },
   {
-   "t": 42.10621315192744,
+   "t": 43.79478458049887,
    "text": "Trinken: alle 60 Minuten",
    "scene": "setup"
   },
   {
-   "t": 44.406213151927446,
+   "t": 46.094784580498875,
    "text": "Kurze Pausen: alle 90 Minuten",
    "scene": "setup"
   },
   {
-   "t": 75.49446712018143,
+   "t": 77.57777777777781,
    "text": "Trinken: 60 → 30 Minuten",
    "scene": "settings"
   },
   {
-   "t": 102.12167800453518,
+   "t": 104.39278911564631,
    "text": "Kurze Pausen: 90 → 120 Minuten",
    "scene": "settings"
   },
   {
-   "t": 106.42167800453518,
+   "t": 108.6927891156463,
    "text": "Änderungen speichern",
    "scene": "settings"
   },
   {
-   "t": 133.6757142857143,
+   "t": 137.17748299319732,
    "text": "Erinnerung im Prototyp manuell demonstrieren",
    "scene": "postpone"
   },
   {
-   "t": 138.72571428571428,
+   "t": 143.3395918367347,
    "text": "Option: In 5 Min. erinnern",
    "scene": "postpone"
   },
   {
-   "t": 142.2757142857143,
+   "t": 146.88959183673472,
    "text": "Bestätigung der Auswahl",
    "scene": "postpone"
   },
   {
-   "t": 162.49714285714282,
+   "t": 167.88798185941042,
    "text": "Option: Erledigt",
    "scene": "done"
   },
   {
-   "t": 165.74714285714285,
+   "t": 171.13798185941044,
    "text": "Direktes Feedback nach der Aktion",
    "scene": "done"
   },
   {
-   "t": 191.73920634920626,
+   "t": 198.31335600907025,
    "text": "Manuell aktivieren",
    "scene": "focus"
   },
   {
-   "t": 195.98920634920626,
+   "t": 202.56335600907025,
    "text": "Erinnerungen während der Fokusphase zurückgestellt",
    "scene": "focus"
   },
   {
-   "t": 208.02054421768693,
+   "t": 214.8965532879818,
    "text": "Jederzeit manuell beenden",
    "scene": "focus"
   },
   {
-   "t": 220.2896145124715,
+   "t": 227.3746031746031,
    "text": "Auch ohne Erinnerungen fortfahren",
    "scene": "alt"
   },
   {
-   "t": 225.3675056689341,
+   "t": 232.9865532879818,
    "text": "Startseite ohne aktive Erinnerungen",
    "scene": "alt"
   }
  ],
  "restarts": [
   {
-   "t": 86.33505668934244,
+   "t": 88.2810884353742,
    "text": "Erneuter Start · Startseite mit Standardwerten"
   },
   {
-   "t": 122.48324263038552,
+   "t": 124.9633333333334,
    "text": "Ausgangspunkt · Startseite"
   },
   {
-   "t": 154.99712018140585,
+   "t": 159.98160997732424,
    "text": "Ausgangspunkt · Startseite"
   },
   {
-   "t": 179.36251700680265,
+   "t": 185.5070975056689,
    "text": "Ausgangspunkt · Startseite"
   },
   {
-   "t": 213.97054421768692,
+   "t": 220.84655328798178,
    "text": "Neustart · Ersteinrichtung"
   }
  ],
  "speech": [
   {
    "t": 2.1,
-   "d": 4.040272108843538,
-   "wav": "tts/6785d088f6d823c0.wav",
+   "d": 4.005442176870749,
+   "wav": "tts/a1ee474798198bc4.wav",
    "text": "In diesem Video stelle ich meinen interaktiven Lo-Fi-Prototyp vor.",
    "scene": "intro"
   },
   {
-   "t": 6.590272108843538,
-   "d": 9.47374149659864,
-   "wav": "tts/b0cfae069179fe99.wav",
+   "t": 6.555442176870749,
+   "d": 10.356099773242631,
+   "wav": "tts/8130dfdc2de4bd9c.wav",
    "text": "Der Gesundheitswächter ist ein mobiles App-Konzept, das Menschen während konzentrierter Arbeits- und Lernphasen dabei unterstützen soll, das Trinken und kurze Pausen nicht zu vergessen.",
    "scene": "intro"
   },
   {
-   "t": 16.514013605442177,
-   "d": 6.246167800453515,
-   "wav": "tts/dbbd6a09a66dea90.wav",
+   "t": 17.36154195011338,
+   "d": 6.443537414965986,
+   "wav": "tts/7e2b0233999e3e46.wav",
    "text": "Im Mittelpunkt stehen individuell einstellbare Erinnerungen und die selbstbestimmte Kontrolle über Unterbrechungen.",
    "scene": "intro"
   },
   {
-   "t": 25.210181405895693,
-   "d": 5.270929705215419,
-   "wav": "tts/05e865b1e2b471cc.wav",
+   "t": 26.255079365079364,
+   "d": 5.58952380952381,
+   "wav": "tts/9bfd76926eeabce9.wav",
    "text": "Beim ersten Start können Nutzerinnen und Nutzer entscheiden, welche Erinnerungen sie verwenden möchten.",
    "scene": "setup"
   },
   {
-   "t": 30.93111111111111,
-   "d": 4.0751020408163265,
-   "wav": "tts/b8ead540cc32fa00.wav",
+   "t": 32.294603174603175,
+   "d": 4.400181405895691,
+   "wav": "tts/474d69190c88e7e3.wav",
    "text": "Zur Auswahl stehen Trinkerinnerungen und Erinnerungen an kurze Pausen.",
    "scene": "setup"
   },
   {
-   "t": 35.45621315192744,
-   "d": 3.3901133786848074,
-   "wav": "tts/ffe3d42cf3d87184.wav",
+   "t": 37.14478458049887,
+   "d": 3.7964625850340137,
+   "wav": "tts/14b81ee0a540a17d.wav",
    "text": "Beide Arten lassen sich unabhängig voneinander an- und abwählen.",
    "scene": "setup"
   },
   {
-   "t": 41.806213151927444,
-   "d": 6.815056689342404,
-   "wav": "tts/55836a798f51a8b2.wav",
+   "t": 43.49478458049887,
+   "d": 7.48843537414966,
+   "wav": "tts/1dc1b5a5455ef219.wav",
    "text": "Standardmäßig ist ein Intervall von 60 Minuten für das Trinken und 90 Minuten für kurze Pausen vorgesehen.",
    "scene": "setup"
   },
   {
-   "t": 49.07126984126985,
-   "d": 3.7151927437641725,
-   "wav": "tts/3dee6dc5131ec625.wav",
+   "t": 51.433219954648536,
+   "d": 4.133151927437642,
+   "wav": "tts/c58ea06766ef4057.wav",
    "text": "Für diese Demonstration bleiben beide Erinnerungsarten aktiviert.",
    "scene": "setup"
   },
   {
-   "t": 53.236462585034026,
-   "d": 2.5541950113378684,
-   "wav": "tts/37b2e4ac1800bd42.wav",
+   "t": 56.01637188208618,
+   "d": 3.1346938775510202,
+   "wav": "tts/5a9649f35f962bc2.wav",
    "text": "Nach dem Klick auf ‚Weiter‘ erscheint die Startseite.",
    "scene": "setup"
   },
   {
-   "t": 56.240657596371896,
-   "d": 4.5859410430839,
-   "wav": "tts/1ea7db7689460ac8.wav",
+   "t": 59.60106575963721,
+   "d": 4.527891156462585,
+   "wav": "tts/c3690fbd7f642ced.wav",
    "text": "Dort sind die gewählten Erinnerungen und ihre Intervalle auf einen Blick sichtbar.",
    "scene": "setup"
   },
   {
-   "t": 63.2765986394558,
-   "d": 6.0836281179138325,
-   "wav": "tts/07881569ce40e988.wav",
+   "t": 66.5789569160998,
+   "d": 5.630839002267574,
+   "wav": "tts/8460ae0c7a26ccab.wav",
    "text": "Über die Einstellungen können die Zeitintervalle an persönliche Arbeits- und Lerngewohnheiten angepasst werden.",
    "scene": "settings"
   },
   {
-   "t": 69.81022675736963,
-   "d": 4.934240362811791,
-   "wav": "tts/e5e7ce8c7667709e.wav",
+   "t": 72.65979591836738,
+   "d": 4.167981859410431,
+   "wav": "tts/18de0c4ffe62b778.wav",
    "text": "Für das Trinken stehen 30, 60 und 90 Minuten zur Auswahl.",
    "scene": "settings"
   },
   {
-   "t": 75.19446712018143,
-   "d": 4.527891156462585,
-   "wav": "tts/366756472fa48b21.wav",
+   "t": 77.27777777777781,
+   "d": 4.760090702947846,
+   "wav": "tts/bc4efc8e5d2d2d14.wav",
    "text": "Ich ändere das Intervall für das Trinken auf 30 Minuten und speichere die Änderung.",
    "scene": "settings"
   },
   {
-   "t": 80.34446712018143,
-   "d": 5.340589569160998,
-   "wav": "tts/2434f3a3fbfe7bb0.wav",
+   "t": 82.48786848072567,
+   "d": 5.143219954648526,
+   "wav": "tts/53a0f2a6b52b14fc.wav",
    "text": "Auf der Startseite wird nun das neue Intervall für das Trinken von 30 Minuten angezeigt.",
    "scene": "settings"
   },
   {
-   "t": 86.13505668934243,
-   "d": 8.974512471655329,
-   "wav": "tts/b88fcd8dc6fedc02.wav",
+   "t": 88.0810884353742,
+   "d": 9.346031746031747,
+   "wav": "tts/9a596a89e4406a87.wav",
    "text": "Im Prototyp ist jede Intervalländerung als eigener Ablauf umgesetzt. Für das Pausenintervall beginne ich deshalb erneut auf der Startseite mit den Standardwerten.",
    "scene": "settings"
   },
   {
-   "t": 95.55956916099777,
-   "d": 5.712108843537415,
-   "wav": "tts/23f5772837cf8234.wav",
+   "t": 97.87712018140594,
+   "d": 5.6656689342403626,
+   "wav": "tts/c3ab5f86640b88d3.wav",
    "text": "Die Pausenerinnerungen können auf 60, 90 oder 120 Minuten eingestellt werden.",
    "scene": "settings"
   },
   {
-   "t": 101.72167800453518,
-   "d": 7.441995464852607,
-   "wav": "tts/3103d246ccf98d7a.wav",
+   "t": 103.9927891156463,
+   "d": 7.883174603174603,
+   "wav": "tts/e331e16b33377fdd.wav",
    "text": "Das Intervall für das Trinken bleibt bei 60 Minuten. Das Pausenintervall ändere ich auf 120 Minuten und speichere.",
    "scene": "settings"
   },
   {
-   "t": 109.61367346938779,
-   "d": 5.584399092970521,
-   "wav": "tts/935ec8f7f71a1033.wav",
+   "t": 112.32596371882092,
+   "d": 5.630839002267574,
+   "wav": "tts/6454730b26b666b3.wav",
    "text": "Nach dem Speichern zeigt die Startseite das neue Pausenintervall von 120 Minuten.",
    "scene": "settings"
   },
   {
-   "t": 115.64807256235831,
-   "d": 5.085170068027211,
-   "wav": "tts/d46c5d6e754df0d6.wav",
+   "t": 118.4068027210885,
+   "d": 4.806530612244898,
+   "wav": "tts/e0a5345edcf04ca6.wav",
    "text": "So können Nutzerinnen und Nutzer selbst bestimmen, wie häufig sie erinnert werden möchten.",
    "scene": "settings"
   },
   {
-   "t": 123.18324263038552,
-   "d": 4.597551020408163,
-   "wav": "tts/58e5c12e8872843b.wav",
+   "t": 125.6633333333334,
+   "d": 5.2477097505668935,
+   "wav": "tts/c0b6ffd313c21b0c.wav",
    "text": "Der Gesundheitswächter bietet zwei Möglichkeiten, auf eine Trinkerinnerung zu reagieren.",
    "scene": "postpone"
   },
   {
-   "t": 128.2307936507937,
-   "d": 4.794920634920635,
-   "wav": "tts/49720626ce29e361.wav",
+   "t": 131.36104308390028,
+   "d": 5.166439909297052,
+   "wav": "tts/2f2cb55d21ea258f.wav",
    "text": "Wenn eine Unterbrechung gerade ungünstig ist, kann der Hinweis kurzfristig verschoben werden.",
    "scene": "postpone"
   },
   {
-   "t": 133.4757142857143,
-   "d": 3.842902494331066,
-   "wav": "tts/c93bbeee894bf1f2.wav",
-   "text": "Im Prototyp wird die Erinnerung über eine Demo-Schaltfläche geöffnet.",
+   "t": 136.97748299319733,
+   "d": 5.712108843537415,
+   "wav": "tts/b311cc675ac94bf4.wav",
+   "text": "Im Prototyp wird die Erinnerung über die Schaltfläche ‚Demo: Trinkerinnerung anzeigen‘ geöffnet.",
    "scene": "postpone"
   },
   {
-   "t": 138.5257142857143,
-   "d": 2.5658049886621317,
-   "wav": "tts/6391ce9de59199cd.wav",
+   "t": 143.13959183673472,
+   "d": 2.8328344671201813,
+   "wav": "tts/266d8e2b3b14c00f.wav",
    "text": "Ich wähle die Option ‚In 5 Min. erinnern‘.",
    "scene": "postpone"
   },
   {
-   "t": 141.97571428571428,
-   "d": 3.01859410430839,
-   "wav": "tts/78f1a6e0961e6129.wav",
+   "t": 146.5895918367347,
+   "d": 3.7384126984126986,
+   "wav": "tts/de7b3694afebbfd5.wav",
    "text": "Anschließend erscheint eine Bestätigung der gewählten Aktion.",
    "scene": "postpone"
   },
   {
-   "t": 146.02571428571426,
-   "d": 7.22140589569161,
-   "wav": "tts/993cc6657b7240ac.wav",
+   "t": 150.7780045351474,
+   "d": 7.453605442176871,
+   "wav": "tts/5ae316de4e1a626f.wav",
    "text": "Diese Funktion soll mehr Flexibilität ermöglichen, ohne die Nutzerinnen und Nutzer zu einer sofortigen Unterbrechung zu zwingen.",
    "scene": "postpone"
   },
   {
-   "t": 155.69712018140586,
-   "d": 3.7500226757369615,
-   "wav": "tts/0f5c33e74a13a1e7.wav",
+   "t": 160.68160997732426,
+   "d": 4.156371882086168,
+   "wav": "tts/a188d14f71bcfabb.wav",
    "text": "Alternativ kann die Trinkerinnerung direkt als erledigt markiert werden.",
    "scene": "done"
   },
   {
-   "t": 159.89714285714282,
-   "d": 4.5859410430839,
-   "wav": "tts/94c80612bbc10c8d.wav",
-   "text": "Dazu öffne ich den Erinnerungsbildschirm erneut und wähle die Schaltfläche ‚Erledigt‘.",
+   "t": 165.28798185941042,
+   "d": 4.028662131519274,
+   "wav": "tts/eb5e252303c9b457.wav",
+   "text": "Dazu öffne ich die Erinnerung erneut und wähle die Option ‚Erledigt‘.",
    "scene": "done"
   },
   {
-   "t": 165.44714285714284,
-   "d": 3.378503401360544,
-   "wav": "tts/170acfd9e7abd28d.wav",
+   "t": 170.83798185941043,
+   "d": 3.7035827664399092,
+   "wav": "tts/e9698b2c8667333d.wav",
    "text": "Die erfolgreiche Auswahl wird durch eine Bestätigung dargestellt.",
    "scene": "done"
   },
   {
-   "t": 169.49714285714282,
-   "d": 8.115374149659864,
-   "wav": "tts/b077016fabb0f765.wav",
+   "t": 174.99156462585034,
+   "d": 8.765532879818593,
+   "wav": "tts/7213ced667d86ec2.wav",
    "text": "Mit den beiden Optionen ‚Erledigt‘ und ‚In 5 Min. erinnern‘ bietet die App eine einfache Möglichkeit, situationsabhängig auf eine Erinnerung zu reagieren.",
    "scene": "done"
   },
   {
-   "t": 180.06251700680266,
-   "d": 4.516281179138322,
-   "wav": "tts/8f0b6108c7c24e2c.wav",
+   "t": 186.2070975056689,
+   "d": 4.771700680272109,
+   "wav": "tts/78253f2063fdc346.wav",
    "text": "Ein weiteres zentrales Element ist der manuell steuerbare Fokusmodus.",
    "scene": "focus"
   },
   {
-   "t": 185.02879818594099,
-   "d": 6.060408163265306,
-   "wav": "tts/6a126117eeab3858.wav",
-   "text": "Er richtet sich an Situationen, in denen Nutzerinnen und Nutzer möglichst ungestört arbeiten oder lernen möchten.",
+   "t": 191.42879818594102,
+   "d": 6.2345578231292516,
+   "wav": "tts/ae707321a610b29f.wav",
+   "text": "Er ist für Situationen gedacht, in denen Nutzerinnen und Nutzer ohne Störungen arbeiten oder lernen möchten.",
    "scene": "focus"
   },
   {
-   "t": 191.53920634920627,
-   "d": 3.053424036281179,
-   "wav": "tts/4436861dba48b686.wav",
+   "t": 198.11335600907026,
+   "d": 3.4481632653061225,
+   "wav": "tts/2fdd0ef1c64b54e9.wav",
    "text": "Über die Startseite kann der Fokusmodus aktiviert werden.",
    "scene": "focus"
   },
   {
-   "t": 195.58920634920625,
-   "d": 5.909478458049887,
-   "wav": "tts/95778997c20a1f9c.wav",
+   "t": 202.16335600907024,
+   "d": 5.990748299319728,
+   "wav": "tts/dd9fd405a5214ff4.wav",
    "text": "Während der Fokusphase werden die regulären Erinnerungen auf der Oberfläche als zurückgestellt angezeigt.",
    "scene": "focus"
   },
   {
-   "t": 201.94868480725611,
-   "d": 5.421859410430839,
-   "wav": "tts/d3162c719b5ff7fb.wav",
+   "t": 208.60410430838996,
+   "d": 5.642448979591837,
+   "wav": "tts/9e23d27b535fe336.wav",
    "text": "Die Nutzerinnen und Nutzer können selbst entscheiden, wann sie den Fokusmodus wieder verlassen möchten.",
    "scene": "focus"
   },
   {
-   "t": 207.82054421768694,
-   "d": 4.191201814058957,
-   "wav": "tts/168682672f915042.wav",
+   "t": 214.6965532879818,
+   "d": 4.330521541950113,
+   "wav": "tts/159823f0679fc4bd.wav",
    "text": "Mit ‚Fokusmodus beenden‘ kehrt die App zur regulären Startseite zurück.",
    "scene": "focus"
   },
   {
-   "t": 214.67054421768694,
-   "d": 4.96907029478458,
-   "wav": "tts/60044568ea3056d0.wav",
+   "t": 221.5465532879818,
+   "d": 5.178049886621316,
+   "wav": "tts/1e20c9c5b1a0da2c.wav",
    "text": "Bei der Ersteinrichtung besteht außerdem die Möglichkeit, keine Erinnerungen auszuwählen.",
    "scene": "alt"
   },
   {
-   "t": 220.0896145124715,
-   "d": 4.527891156462585,
-   "wav": "tts/49a5c0701cabd8c3.wav",
+   "t": 227.1746031746031,
+   "d": 5.061950113378685,
+   "wav": "tts/1b5e445be8e7a45b.wav",
    "text": "In diesem Fall kann die Einrichtung ohne aktive Erinnerungsarten abgeschlossen werden.",
    "scene": "alt"
   },
   {
-   "t": 225.06750566893407,
-   "d": 3.599092970521542,
-   "wav": "tts/82029bf907ff4f8d.wav",
+   "t": 232.68655328798178,
+   "d": 3.912562358276644,
+   "wav": "tts/0006095681ff3d36.wav",
    "text": "Die Startseite zeigt anschließend einen entsprechenden Leerzustand.",
    "scene": "alt"
   },
   {
-   "t": 229.11750566893406,
-   "d": 5.352199546485261,
-   "wav": "tts/b8c377d1b390fd62.wav",
+   "t": 237.0491156462584,
+   "d": 6.048798185941043,
+   "wav": "tts/75cdb83a4bd69387.wav",
    "text": "Damit wird deutlich, dass die Verwendung der Erinnerungen eine bewusste Entscheidung während der Ersteinrichtung ist.",
    "scene": "alt"
   },
   {
-   "t": 236.9197052154193,
-   "d": 13.130884353741497,
-   "wav": "tts/544c4139747e4c64.wav",
+   "t": 245.54791383219944,
+   "d": 14.8259410430839,
+   "wav": "tts/06566aa1cfddcf5b.wav",
    "text": "Zusammenfassend zeigt der Lo-Fi-Prototyp vier zentrale Interaktionsbereiche: die Auswahl von Erinnerungen, individuell einstellbare Zeitintervalle, das Bestätigen oder Verschieben von Trinkerinnerungen sowie einen manuell aktivierbaren Fokusmodus.",
    "scene": "summary"
   },
   {
-   "t": 250.50058956916078,
-   "d": 3.564263038548753,
-   "wav": "tts/e97127399b497503.wav",
-   "text": "Die Interaktionen sind im Figma-Prototyp klickbar umgesetzt.",
+   "t": 260.8238548752833,
+   "d": 4.307301587301588,
+   "wav": "tts/ef91365289d457e5.wav",
+   "text": "Alle Interaktionen sind in Figma als klickbare Verbindungen umgesetzt.",
    "scene": "summary"
   },
   {
-   "t": 254.5148526077095,
-   "d": 6.698956916099773,
-   "wav": "tts/a14670d58f943ceb.wav",
+   "t": 265.5811564625849,
+   "d": 7.604535147392291,
+   "wav": "tts/91aaafeb4cb71e69.wav",
    "text": "Automatische Benachrichtigungen und zeitgesteuerte Abläufe werden in dieser Prototypversion noch nicht technisch ausgeführt.",
    "scene": "summary"
   },
   {
-   "t": 261.6638095238093,
-   "d": 7.093696145124716,
-   "wav": "tts/3d9ebfef74dd439e.wav",
+   "t": 273.6356916099772,
+   "d": 6.861496598639456,
+   "wav": "tts/edea3b32d538205a.wav",
    "text": "Der Prototyp dient dazu, zentrale Bedienabläufe und das zugrunde liegende UX-Konzept nachvollziehbar darzustellen.",
    "scene": "summary"
   }
  ],
  "fps": 30,
- "duration": 274.807505668934,
+ "duration": 286.54718820861666,
  "frames": {
   "01A": "4-84",
   "01B": "4-106",
