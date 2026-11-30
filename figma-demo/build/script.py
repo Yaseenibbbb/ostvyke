@@ -9,8 +9,8 @@ import hashlib, json, os, re, subprocess, wave
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PIPER = os.path.join(ROOT, '..', '.venv', 'bin', 'piper')
-VOICE = os.path.join(ROOT, '..', 'voices', 'de_DE-kerstin-medium.onnx')
-PITCH = 2 ** (2 / 12)  # +2 semitones, formants preserved: a younger female register
+VOICE = os.path.join(ROOT, '..', 'voices', 'de_DE-thorsten-high.onnx')
+PITCH = 1.0  # no pitch change (the female version used Kerstin at +2 semitones)
 CACHE = os.path.join(ROOT, 'tts'); os.makedirs(CACHE, exist_ok=True)
 SR = 22050
 
@@ -40,8 +40,9 @@ def synth(text):
     p = os.path.join(CACHE, key + '.wav')
     if not os.path.exists(p):
         raw = p + '.raw.wav'
-        subprocess.run([PIPER, '-m', VOICE, '-f', raw, '--length-scale', '1.0', '--sentence-silence', '0'], input=t.encode(), check=True, capture_output=True)
-        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', raw, '-af', f'rubberband=pitch={PITCH}:formant=preserved', '-ar', str(SR), '-ac', '1', p], check=True)
+        subprocess.run([PIPER, '-m', VOICE, '-f', raw, '--length-scale', '1.04', '--sentence-silence', '0'], input=t.encode(), check=True, capture_output=True)
+        af = ['-af', f'rubberband=pitch={PITCH}:formant=preserved'] if PITCH != 1.0 else []
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', raw, *af, '-ar', str(SR), '-ac', '1', p], check=True)
         os.remove(raw)
     w = wave.open(p); d = w.getnframes() / w.getframerate(); w.close()
     return p, d
@@ -52,7 +53,7 @@ def synth(text):
 # ('point', target) moves the cursor to rest on an element; ('key', text) adds a caption bullet
 SCENES = [
  dict(id='intro', num='', title='Gesundheitswächter', sub='Interaktiver Lo-Fi-Prototyp', screen='01A', beats=[
-   dict(say='In diesem Video stelle ich meinen interaktiven Lo-Fi-Prototyp vor.'),
+   dict(say='Dieses Video demonstriert den interaktiven Lo-Fi-Prototyp der Anwendung.'),
    dict(say='Der Gesundheitswächter ist ein mobiles App-Konzept, das Menschen während konzentrierter Arbeits- und Lernphasen dabei unterstützen soll, das Trinken und kurze Pausen nicht zu vergessen.'),
    dict(say='Im Mittelpunkt stehen individuell einstellbare Erinnerungen und die selbstbestimmte Kontrolle über Unterbrechungen.'),
  ]),
@@ -68,25 +69,25 @@ SCENES = [
  dict(id='settings', num='02', title='Erinnerungsintervalle anpassen', desc='Die Intervalle lassen sich an persönliche Arbeits- und Lerngewohnheiten anpassen.', screen='02A', beats=[
    dict(say='Über die Einstellungen können die Zeitintervalle an persönliche Arbeits- und Lerngewohnheiten angepasst werden.', do=[(0.8, 'click', 'einst', '06')]),
    dict(say='Für das Trinken stehen 30, 60 und 90 Minuten zur Auswahl.', do=[(0.2, 'click', 'dd_trink', '06A')]),
-   dict(say='Ich ändere das Intervall für das Trinken auf 30 Minuten und speichere die Änderung.', do=[(0.3, 'key', 'Trinken: 60 → 30 Minuten'), (0.6, 'click', 'opt30', '06-30'), (2.9, 'click', 'speichern', '02B')], min=4.6),
+   dict(say='Im Beispiel wird das Intervall für das Trinken auf 30 Minuten geändert und gespeichert.', do=[(0.3, 'key', 'Trinken: 60 → 30 Minuten'), (0.6, 'click', 'opt30', '06-30'), (2.9, 'click', 'speichern', '02B')], min=4.6),
    dict(say='Auf der Startseite wird nun das neue Intervall für das Trinken von 30 Minuten angezeigt.', min=4.2),
-   dict(say='Im Prototyp ist jede Intervalländerung als eigener Ablauf umgesetzt. Für das Pausenintervall beginne ich deshalb erneut auf der Startseite mit den Standardwerten.', do=[(0.2, 'restart', '02A', 'Erneuter Start · Startseite mit Standardwerten')]),
+   dict(say='Im Prototyp ist jede Intervalländerung als eigener Ablauf umgesetzt. Das Pausenintervall wird deshalb erneut ausgehend von der Startseite mit den Standardwerten gezeigt.', do=[(0.2, 'restart', '02A', 'Erneuter Start · Startseite mit Standardwerten')]),
    dict(say='Die Pausenerinnerungen können auf 60, 90 oder 120 Minuten eingestellt werden.', do=[(0.2, 'click', 'einst', '06'), (1.8, 'click', 'dd_trink', '06A'), (3.2, 'click', 'opt60', '06-60')], min=4.6),
-   dict(say='Das Intervall für das Trinken bleibt bei 60 Minuten. Das Pausenintervall ändere ich auf 120 Minuten und speichere.', do=[(0.3, 'click', 'dd_pause', '06B-t60'), (0.4, 'key', 'Kurze Pausen: 90 → 120 Minuten'), (2.4, 'click', 'opt120', '06-P120'), (4.6, 'click', 'speichern', '02E'), (4.7, 'key', 'Änderungen speichern')], min=6.4),
-   dict(say='Nach dem Speichern zeigt die Startseite das neue Pausenintervall von 120 Minuten.', min=4.0),
+   dict(say='Das Intervall für das Trinken bleibt bei 60 Minuten. Das Pausenintervall wird auf 120 Minuten geändert und gespeichert.', do=[(0.3, 'click', 'dd_pause', '06B-t60'), (0.4, 'key', 'Kurze Pausen: 90 → 120 Minuten'), (2.4, 'click', 'opt120', '06-P120'), (4.6, 'click', 'speichern', '02E'), (4.7, 'key', 'Änderungen speichern')], min=6.4),
+   dict(say='Nach dem Speichern zeigt die Startseite das neue Intervall für kurze Pausen von 120 Minuten.', min=4.0),
    dict(say='So können Nutzerinnen und Nutzer selbst bestimmen, wie häufig sie erinnert werden möchten.'),
  ]),
  dict(id='postpone', num='03', title='Trinkerinnerung verschieben', desc='Passt eine Unterbrechung gerade nicht, lässt sich der Hinweis verschieben.', screen='02A', restart='Ausgangspunkt · Startseite', beats=[
    dict(say='Der Gesundheitswächter bietet zwei Möglichkeiten, auf eine Trinkerinnerung zu reagieren.', do=[(0.6, 'point', 'demo')]),
    dict(say='Wenn eine Unterbrechung gerade ungünstig ist, kann der Hinweis kurzfristig verschoben werden.'),
    dict(say='Im Prototyp wird die Erinnerung über die Schaltfläche ‚Demo: Trinkerinnerung anzeigen‘ geöffnet.', do=[(0.2, 'key', 'Erinnerung im Prototyp manuell demonstrieren'), (0.7, 'click', 'demo', '04')], min=4.6),
-   dict(say='Ich wähle die Option ‚In 5 Min. erinnern‘.', do=[(0.2, 'key', 'Option: In 5 Min. erinnern'), (0.5, 'click', 'in5', '05B')], min=3.0),
+   dict(say='Hier wird die Option ‚In 5 Min. erinnern‘ gewählt.', do=[(0.2, 'key', 'Option: In 5 Min. erinnern'), (0.5, 'click', 'in5', '05B')], min=3.0),
    dict(say='Anschließend erscheint eine Bestätigung der gewählten Aktion.', do=[(0.3, 'key', 'Bestätigung der Auswahl')], min=3.6),
    dict(say='Diese Funktion soll mehr Flexibilität ermöglichen, ohne die Nutzerinnen und Nutzer zu einer sofortigen Unterbrechung zu zwingen.'),
  ]),
  dict(id='done', num='04', title='Erinnerung bestätigen', desc='Eine Trinkerinnerung kann direkt als erledigt markiert werden.', screen='02A', restart='Ausgangspunkt · Startseite', beats=[
    dict(say='Alternativ kann die Trinkerinnerung direkt als erledigt markiert werden.', do=[(0.6, 'point', 'demo')]),
-   dict(say='Dazu öffne ich die Erinnerung erneut und wähle die Option ‚Erledigt‘.', do=[(0.4, 'click', 'demo', '04'), (2.6, 'key', 'Option: Erledigt'), (3.3, 'click', 'erledigt', '05A')], min=5.0),
+   dict(say='Dazu wird die Erinnerung erneut geöffnet und die Option ‚Erledigt‘ gewählt.', do=[(0.4, 'click', 'demo', '04'), (2.6, 'key', 'Option: Erledigt'), (3.3, 'click', 'erledigt', '05A')], min=5.0),
    dict(say='Die erfolgreiche Auswahl wird durch eine Bestätigung dargestellt.', do=[(0.3, 'key', 'Direktes Feedback nach der Aktion')], min=3.6),
    dict(say='Mit den beiden Optionen ‚Erledigt‘ und ‚In 5 Min. erinnern‘ bietet die App eine einfache Möglichkeit, situationsabhängig auf eine Erinnerung zu reagieren.'),
  ]),
