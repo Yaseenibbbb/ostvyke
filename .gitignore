@@ -16,3 +16,5 @@ figma-demo/build/out/
 figma-demo/build/tts/
 figma-demo/build/frames/
 figma-demo/raw/sheet*.png
+video-ads/out/
+video-ads/node_modules
