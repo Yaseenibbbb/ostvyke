@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 OUT=../Gesundheitswaechter_Prototyp_Demovideo_P3.mp4
-printf "file 'out/chunk_0.mp4'\nfile 'out/chunk_1.mp4'\nfile 'out/chunk_2.mp4'\nfile 'out/chunk_3.mp4'\n" > out/list.txt
+printf "file 'chunk_0.mp4'\nfile 'chunk_1.mp4'\nfile 'chunk_2.mp4'\nfile 'chunk_3.mp4'\n" > out/list.txt
 ffmpeg -y -loglevel error -f concat -safe 0 -i out/list.txt -c copy out/video.mp4
 ffmpeg -y -loglevel error -i narration.wav -af "highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000" -ar 48000 out/narration_norm.wav
 ffmpeg -y -loglevel error -i out/video.mp4 -i out/narration_norm.wav -map 0:v -map 1:a \
