@@ -1,172 +1,172 @@
 1
-00:00:02,100 --> 00:00:06,305
-In diesem Video stelle ich meinen interaktiven Lo-Fi-Prototyp vor.
+00:00:02,100 --> 00:00:06,480
+Dieses Video demonstriert den interaktiven Lo-Fi-Prototyp der Anwendung.
 
 2
-00:00:06,555 --> 00:00:17,112
+00:00:06,730 --> 00:00:16,136
 Der Gesundheitswächter ist ein mobiles App-Konzept, das Menschen während konzentrierter Arbeits- und Lernphasen dabei unterstützen soll, das Trinken und kurze Pausen nicht zu vergessen.
 
 3
-00:00:17,362 --> 00:00:24,005
+00:00:16,386 --> 00:00:22,821
 Im Mittelpunkt stehen individuell einstellbare Erinnerungen und die selbstbestimmte Kontrolle über Unterbrechungen.
 
 4
-00:00:26,255 --> 00:00:32,045
+00:00:25,071 --> 00:00:30,449
 Beim ersten Start können Nutzerinnen und Nutzer entscheiden, welche Erinnerungen sie verwenden möchten.
 
 5
-00:00:32,295 --> 00:00:36,895
+00:00:30,699 --> 00:00:34,893
 Zur Auswahl stehen Trinkerinnerungen und Erinnerungen an kurze Pausen.
 
 6
-00:00:37,145 --> 00:00:41,141
+00:00:35,143 --> 00:00:38,965
 Beide Arten lassen sich unabhängig voneinander an- und abwählen.
 
 7
-00:00:43,495 --> 00:00:51,183
+00:00:41,493 --> 00:00:48,403
 Standardmäßig ist ein Intervall von 60 Minuten für das Trinken und 90 Minuten für kurze Pausen vorgesehen.
 
 8
-00:00:51,433 --> 00:00:55,766
+00:00:48,653 --> 00:00:52,766
 Für diese Demonstration bleiben beide Erinnerungsarten aktiviert.
 
 9
-00:00:56,016 --> 00:00:59,351
+00:00:53,016 --> 00:00:56,084
 Nach dem Klick auf ‚Weiter‘ erscheint die Startseite.
 
 10
-00:00:59,601 --> 00:01:04,329
+00:00:56,334 --> 00:01:00,736
 Dort sind die gewählten Erinnerungen und ihre Intervalle auf einen Blick sichtbar.
 
 11
-00:01:06,579 --> 00:01:12,410
+00:01:02,986 --> 00:01:08,875
 Über die Einstellungen können die Zeitintervalle an persönliche Arbeits- und Lerngewohnheiten angepasst werden.
 
 12
-00:01:12,660 --> 00:01:17,028
+00:01:09,125 --> 00:01:13,969
 Für das Trinken stehen 30, 60 und 90 Minuten zur Auswahl.
 
 13
-00:01:17,278 --> 00:01:22,238
-Ich ändere das Intervall für das Trinken auf 30 Minuten und speichere die Änderung.
+00:01:14,219 --> 00:01:19,284
+Im Beispiel wird das Intervall für das Trinken auf 30 Minuten geändert und gespeichert.
 
 14
-00:01:22,488 --> 00:01:27,831
+00:01:19,534 --> 00:01:24,831
 Auf der Startseite wird nun das neue Intervall für das Trinken von 30 Minuten angezeigt.
 
 15
-00:01:28,081 --> 00:01:37,627
-Im Prototyp ist jede Intervalländerung als eigener Ablauf umgesetzt. Für das Pausenintervall beginne ich deshalb erneut auf der Startseite mit den Standardwerten.
+00:01:25,081 --> 00:01:34,638
+Im Prototyp ist jede Intervalländerung als eigener Ablauf umgesetzt. Das Pausenintervall wird deshalb erneut ausgehend von der Startseite mit den Standardwerten gezeigt.
 
 16
-00:01:37,877 --> 00:01:43,743
+00:01:34,888 --> 00:01:40,649
 Die Pausenerinnerungen können auf 60, 90 oder 120 Minuten eingestellt werden.
 
 17
-00:01:43,993 --> 00:01:52,076
-Das Intervall für das Trinken bleibt bei 60 Minuten. Das Pausenintervall ändere ich auf 120 Minuten und speichere.
+00:01:40,899 --> 00:01:48,507
+Das Intervall für das Trinken bleibt bei 60 Minuten. Das Pausenintervall wird auf 120 Minuten geändert und gespeichert.
 
 18
-00:01:52,326 --> 00:01:58,157
-Nach dem Speichern zeigt die Startseite das neue Pausenintervall von 120 Minuten.
+00:01:48,757 --> 00:01:55,156
+Nach dem Speichern zeigt die Startseite das neue Intervall für kurze Pausen von 120 Minuten.
 
 19
-00:01:58,407 --> 00:02:03,413
+00:01:55,406 --> 00:02:00,204
 So können Nutzerinnen und Nutzer selbst bestimmen, wie häufig sie erinnert werden möchten.
 
 20
-00:02:05,663 --> 00:02:11,111
+00:02:02,454 --> 00:02:07,414
 Der Gesundheitswächter bietet zwei Möglichkeiten, auf eine Trinkerinnerung zu reagieren.
 
 21
-00:02:11,361 --> 00:02:16,727
+00:02:07,664 --> 00:02:12,438
 Wenn eine Unterbrechung gerade ungünstig ist, kann der Hinweis kurzfristig verschoben werden.
 
 22
-00:02:16,977 --> 00:02:22,890
+00:02:12,688 --> 00:02:18,438
 Im Prototyp wird die Erinnerung über die Schaltfläche ‚Demo: Trinkerinnerung anzeigen‘ geöffnet.
 
 23
-00:02:23,140 --> 00:02:26,172
-Ich wähle die Option ‚In 5 Min. erinnern‘.
+00:02:18,688 --> 00:02:21,744
+Hier wird die Option ‚In 5 Min. erinnern‘ gewählt.
 
 24
-00:02:26,590 --> 00:02:30,528
+00:02:22,138 --> 00:02:25,623
 Anschließend erscheint eine Bestätigung der gewählten Aktion.
 
 25
-00:02:30,778 --> 00:02:38,432
+00:02:26,188 --> 00:02:33,296
 Diese Funktion soll mehr Flexibilität ermöglichen, ohne die Nutzerinnen und Nutzer zu einer sofortigen Unterbrechung zu zwingen.
 
 26
-00:02:40,682 --> 00:02:45,038
+00:02:35,546 --> 00:02:39,438
 Alternativ kann die Trinkerinnerung direkt als erledigt markiert werden.
 
 27
-00:02:45,288 --> 00:02:49,517
-Dazu öffne ich die Erinnerung erneut und wähle die Option ‚Erledigt‘.
+00:02:39,688 --> 00:02:43,765
+Dazu wird die Erinnerung erneut geöffnet und die Option ‚Erledigt‘ gewählt.
 
 28
-00:02:50,838 --> 00:02:54,742
+00:02:45,238 --> 00:02:49,025
 Die erfolgreiche Auswahl wird durch eine Bestätigung dargestellt.
 
 29
-00:02:54,992 --> 00:03:03,957
+00:02:49,288 --> 00:02:58,056
 Mit den beiden Optionen ‚Erledigt‘ und ‚In 5 Min. erinnern‘ bietet die App eine einfache Möglichkeit, situationsabhängig auf eine Erinnerung zu reagieren.
 
 30
-00:03:06,207 --> 00:03:11,179
+00:03:00,306 --> 00:03:04,860
 Ein weiteres zentrales Element ist der manuell steuerbare Fokusmodus.
 
 31
-00:03:11,429 --> 00:03:17,863
+00:03:05,110 --> 00:03:11,289
 Er ist für Situationen gedacht, in denen Nutzerinnen und Nutzer ohne Störungen arbeiten oder lernen möchten.
 
 32
-00:03:18,113 --> 00:03:21,762
+00:03:11,539 --> 00:03:14,815
 Über die Startseite kann der Fokusmodus aktiviert werden.
 
 33
-00:03:22,163 --> 00:03:28,354
+00:03:15,589 --> 00:03:21,710
 Während der Fokusphase werden die regulären Erinnerungen auf der Oberfläche als zurückgestellt angezeigt.
 
 34
-00:03:28,604 --> 00:03:34,447
+00:03:21,960 --> 00:03:27,675
 Die Nutzerinnen und Nutzer können selbst entscheiden, wann sie den Fokusmodus wieder verlassen möchten.
 
 35
-00:03:34,697 --> 00:03:39,227
+00:03:27,925 --> 00:03:32,026
 Mit ‚Fokusmodus beenden‘ kehrt die App zur regulären Startseite zurück.
 
 36
-00:03:41,547 --> 00:03:46,925
+00:03:34,775 --> 00:03:39,816
 Bei der Ersteinrichtung besteht außerdem die Möglichkeit, keine Erinnerungen auszuwählen.
 
 37
-00:03:47,175 --> 00:03:52,437
+00:03:40,066 --> 00:03:44,922
 In diesem Fall kann die Einrichtung ohne aktive Erinnerungsarten abgeschlossen werden.
 
 38
-00:03:52,687 --> 00:03:56,799
+00:03:45,172 --> 00:03:49,040
 Die Startseite zeigt anschließend einen entsprechenden Leerzustand.
 
 39
-00:03:57,049 --> 00:04:03,298
+00:03:49,290 --> 00:03:55,028
 Damit wird deutlich, dass die Verwendung der Erinnerungen eine bewusste Entscheidung während der Ersteinrichtung ist.
 
 40
-00:04:05,548 --> 00:04:20,574
+00:03:57,278 --> 00:04:10,865
 Zusammenfassend zeigt der Lo-Fi-Prototyp vier zentrale Interaktionsbereiche: die Auswahl von Erinnerungen, individuell einstellbare Zeitintervalle, das Bestätigen oder Verschieben von Trinkerinnerungen sowie einen manuell aktivierbaren Fokusmodus.
 
 41
-00:04:20,824 --> 00:04:25,331
+00:04:11,115 --> 00:04:15,401
 Alle Interaktionen sind in Figma als klickbare Verbindungen umgesetzt.
 
 42
-00:04:25,581 --> 00:04:33,386
+00:04:15,651 --> 00:04:22,957
 Automatische Benachrichtigungen und zeitgesteuerte Abläufe werden in dieser Prototypversion noch nicht technisch ausgeführt.
 
 43
-00:04:33,636 --> 00:04:40,697
+00:04:23,207 --> 00:04:30,315
 Der Prototyp dient dazu, zentrale Bedienabläufe und das zugrunde liegende UX-Konzept nachvollziehbar darzustellen.
 
